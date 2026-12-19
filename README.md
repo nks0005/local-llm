@@ -1,6 +1,6 @@
 # local-llm
 
-로컬 LLM을 설치하고, 파라미터를 읽고, 추론 설정과 파인튜닝을 판단하기 위한 노트 저장소입니다.
+로컬 LLM을 설치하고, 파라미터를 읽고, 추론 설정과 파인튜닝을 판단하고, 결과를 검증·비교하기 위한 노트 저장소입니다.
 
 코드보다 문서가 중심입니다. 모델 가중치와 비밀값은 저장소에 넣지 않습니다.
 
@@ -19,6 +19,9 @@
 | [07. 코딩용 로컬 LLM](document/07-coding.md) | 코드 분석·개발에 쓸 때의 제약 |
 | [08. 파인튜닝](document/08-finetuning.md) | full fine-tune, LoRA, QLoRA |
 | [09. 로컬 튜닝](document/09-local-tuning.md) | 프롬프트, 샘플링, 양자화, 어댑터를 고르는 순서 |
+| [10. 검증](document/10-verification.md) | 재현성, 정답 여부, 양자화 손실 |
+| [11. 성능](document/11-performance.md) | prompt 처리 속도, 생성 속도, 메모리 |
+| [12. 비교](document/12-comparison.md) | 같은 조건의 비교, 공개 벤치마크를 읽는 법 |
 
 ## 기준
 

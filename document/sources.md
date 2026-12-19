@@ -21,3 +21,15 @@
 - Transformers bitsandbytes: https://huggingface.co/docs/transformers/quantization/bitsandbytes
 - Qwen3.5-4B model card: https://huggingface.co/Qwen/Qwen3.5-4B
 - Qwen4-35B-A3B model card: https://huggingface.co/Qwen/Qwen4-35B-A3B
+
+## 검증과 비교
+
+- llama.cpp perplexity: https://github.com/ggml-org/llama.cpp/blob/master/tools/perplexity/README.md
+- llama.cpp llama-bench: https://github.com/ggml-org/llama.cpp/blob/master/tools/llama-bench/README.md
+- Thinking Machines Lab, Defeating Nondeterminism in LLM Inference: https://thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference/
+- HumanEval paper: https://arxiv.org/abs/2107.03374
+- HumanEval harness: https://github.com/openai/human-eval
+- LiveCodeBench: https://github.com/LiveCodeBench/LiveCodeBench
+- SWE-bench: https://github.com/SWE-bench/SWE-bench
+- SWE-bench Verified: https://www.swebench.com/verified.html
+- lm-evaluation-harness: https://github.com/EleutherAI/lm-evaluation-harness

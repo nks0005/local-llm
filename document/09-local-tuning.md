@@ -90,9 +90,15 @@ repeat_penalty:
 thinking:
 seed:
 프롬프트 요약:
+반복 횟수:
+출력 일치 횟수:
 통과한 테스트:
 실패한 테스트:
+pp tokens/s:
+tg tokens/s:
 ```
+
+설정 비교의 기준은 [검증](10-verification.md)과 [비교](12-comparison.md)를 따릅니다.
 
 ## 출처
 

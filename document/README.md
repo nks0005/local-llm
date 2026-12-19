@@ -1,8 +1,10 @@
 # document
 
-로컬 LLM 세팅 지식 모음입니다.
+로컬 LLM 세팅과 검증 지식 모음입니다.
 
 ## 읽는 순서
+
+### 실행
 
 1. [로컬 LLM이란](01-overview.md)
 2. [파라미터](02-parameters.md)
@@ -10,9 +12,20 @@
 4. [양자화](04-quantization.md)
 5. [런타임 설정](05-runtime-settings.md)
 6. [세팅할 때 볼 것](06-setup-checklist.md)
+
+### 용도와 조정
+
 7. [코딩용 로컬 LLM](07-coding.md)
 8. [파인튜닝](08-finetuning.md)
 9. [로컬 튜닝](09-local-tuning.md)
+
+### 검증과 비교
+
+10. [검증](10-verification.md)
+11. [성능](11-performance.md)
+12. [비교](12-comparison.md)
+
+모델을 고른 뒤에는 10번부터 다시 봅니다. 같은 조건에서 결과가 재현되는지, 테스트가 통과하는지, 속도와 메모리가 쓸 만한지를 따로 확인합니다.
 
 ## 출처
 
