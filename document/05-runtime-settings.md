@@ -74,10 +74,10 @@ GGUF 파일을 직접 실행할 때 자주 보는 옵션입니다.
 예:
 
 ```bash
-llama-cli -m model-Q4_K_M.gguf -c 8192 -ngl 99 --temp 0.2 --top-p 0.9
+llama cli -m model-Q4_K_M.gguf -c 8192 -ngl 99 --temp 0.2 --top-p 0.9
 ```
 
-`-ngl`을 크게 줘도 VRAM이 부족하면 일부 레이어가 CPU에 남습니다. 전부 GPU에 올리는 것이 목표라면, 모델 크기나 컨텍스트를 먼저 줄입니다.
+현재 공식 설치본의 명령은 `llama cli`입니다. `llama-cli`도 같은 도구입니다. `-ngl` 기본값은 `auto`입니다. `-ngl`을 크게 줘도 VRAM이 부족하면 일부 레이어가 CPU에 남습니다. 전부 GPU에 올리는 것이 목표라면, 모델 크기나 컨텍스트를 먼저 줄입니다.
 
 ## 채팅 템플릿
 
@@ -99,3 +99,4 @@ Ollama와 공식 GGUF는 보통 템플릿을 포함합니다. 임의의 GGUF를 
 - [Ollama context length](https://docs.ollama.com/context-length)
 - [Ollama Modelfile](https://docs.ollama.com/modelfile)
 - [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- [llama.cpp CLI](https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md)

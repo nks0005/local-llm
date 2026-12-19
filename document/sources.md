@@ -8,6 +8,7 @@
 - Ollama Modelfile: https://docs.ollama.com/modelfile
 - llama.cpp: https://github.com/ggml-org/llama.cpp
 - llama.cpp quantize: https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md
+- llama.cpp CLI: https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md
 - llama.cpp tensor encoding schemes: https://github.com/ggml-org/llama.cpp/wiki/Tensor-Encoding-Schemes
 
 ## 학습
@@ -19,3 +20,4 @@
 - Transformers quantized fine-tuning: https://huggingface.co/docs/transformers/quantization/finetune
 - Transformers bitsandbytes: https://huggingface.co/docs/transformers/quantization/bitsandbytes
 - Qwen3.5-4B model card: https://huggingface.co/Qwen/Qwen3.5-4B
+- Qwen4-35B-A3B model card: https://huggingface.co/Qwen/Qwen4-35B-A3B

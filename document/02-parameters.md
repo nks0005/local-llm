@@ -33,14 +33,16 @@
 8e9 × 16 / 8 = 16 GB
 ```
 
-llama.cpp 문서의 Llama 3.1 예시는 이 감각과 맞습니다.
+같은 llama.cpp 문서의 Llama 3.1 8B 측정표에서는 F16이 14.96 GiB입니다. 14.96 GiB는 약 16.1 GB입니다.
+
+같은 문서의 메모리 예시는 “원본 크기”를 따로 적습니다. 8B 원본 크기 32.1 GB는 F16 측정값 14.96 GiB와 다른 숫자입니다.
 
 | 모델 | 원본 크기 | Q4_K_M |
 | --- | ---: | ---: |
 | 8B | 32.1 GB | 4.9 GB |
 | 70B | 280.9 GB | 43.1 GB |
 
-실제 파일은 scale, 임베딩, 출력층 때문에 단순 계산보다 조금 큽니다. 그래도 “파라미터가 늘면 파일이 커진다”는 관계는 유지됩니다.
+실제 파일은 scale, 임베딩, 출력층 때문에 단순 계산보다 조금 큽니다. 그래도 “파라미터가 늘면 파일이 커진다”는 관계는 유지됩니다. 다운로드 전에는 모델 페이지의 실제 파일 크기를 봅니다.
 
 ### Dense와 MoE
 
@@ -51,7 +53,7 @@ llama.cpp 문서의 Llama 3.1 예시는 이 감각과 맞습니다.
 
 MoE 이름에 `35B-A3B`처럼 두 숫자가 있으면, 앞은 전체 파라미터, 뒤는 토큰당 활성 파라미터입니다. 활성 파라미터가 작다고 해서 모델 파일이 작아지는 것은 아닙니다. 쓰지 않는 expert도 메모리나 디스크에 있어야 라우팅할 수 있습니다.
 
-일부 최신 모델은 여기에 n-gram 임베딩 테이블을 따로 둡니다. 이 테이블은 행렬 곱이 아니라 조회에 가깝기 때문에, 런타임에 따라 SSD에 둘 수 있습니다. 이름에 적힌 파라미터 수와 실제 체크포인트 크기가 다를 수 있으므로, 다운로드 전에 파일 크기를 확인합니다.
+일부 최신 모델은 여기에 n-gram 임베딩 테이블을 따로 둡니다. [Qwen4-35B-A3B 모델 카드](https://huggingface.co/Qwen/Qwen4-35B-A3B)는 본체 35B에 3B가 활성화되고, n-gram 임베딩 20B와 MTP 2B가 더해진다고 적습니다. Hugging Face는 이 모델 크기를 57B params로 표시합니다. n-gram 임베딩은 가속기 메모리를 추가로 쓰지 않는다고 카드에 나와 있습니다. llama.cpp는 4 GiB보다 큰 per-layer embedding 같은 텐서를 디스크에서 필요할 때만 읽을 수 있습니다. 이름에 적힌 파라미터 수와 실제 체크포인트 크기가 다를 수 있으므로, 다운로드 전에 파일 크기를 확인합니다.
 
 ## 컨텍스트 파라미터
 
@@ -123,7 +125,9 @@ temperature를 높이면 낮은 확률 토큰도 선택되기 쉽고, top_p를 �
 ## 출처
 
 - [llama.cpp quantize README](https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md)
+- [llama.cpp CLI](https://github.com/ggml-org/llama.cpp/blob/master/tools/cli/README.md)
 - [Ollama context length](https://docs.ollama.com/context-length)
 - [Ollama Modelfile](https://docs.ollama.com/modelfile)
 - [LoRA paper, arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
 - [Hugging Face PEFT LoRA](https://huggingface.co/docs/peft/main/en/conceptual_guides/lora)
+- [Qwen4-35B-A3B model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)

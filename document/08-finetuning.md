@@ -52,7 +52,7 @@ QLoRA는 기본 모델을 4비트로 양자화해 고정하고, 그 위에 LoRA�
 
 논문은 이 방법으로 65B 모델을 단일 48GB GPU에서 파인튜닝했다고 보고합니다. 같은 논문의 full 16-bit fine-tuning 기준은 780GB가 넘는 메모리였습니다.
 
-논문 Figure 8의 학습 메모리 예시는 batch size 1, sequence length 512, gradient checkpointing 조건입니다.
+논문 Figure 6의 학습 메모리 예시는 batch size 1, sequence length 512, gradient checkpointing 조건입니다. 아래 표의 모델, 어댑터, optimizer 값은 그 그림의 MB 표시입니다. 그림에는 입력 gradient와 weight gradient도 따로 있습니다.
 
 | LLaMA | 총 메모리 | 모델 가중치 | 어댑터 | optimizer |
 | --- | ---: | ---: | ---: | ---: |
