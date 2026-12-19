@@ -1,6 +1,6 @@
 # 출처
 
-문서에 사용한 1차 출처입니다. 확인일: 2026-12-19
+문서에 사용한 1차 출처입니다. 확인일: 2026-12-19. 대시보드 절은 2026-12-20에 확인했습니다.
 
 ## 런타임
 
@@ -33,3 +33,24 @@
 - SWE-bench: https://github.com/SWE-bench/SWE-bench
 - SWE-bench Verified: https://www.swebench.com/verified.html
 - lm-evaluation-harness: https://github.com/EleutherAI/lm-evaluation-harness
+
+## 대시보드
+
+- Grafana dashboard best practices: https://grafana.com/docs/grafana/latest/dashboards/build-dashboards/best-practices/
+- Grafana configure: https://grafana.com/docs/grafana/latest/setup-grafana/configure-grafana/
+- Prometheus getting started: https://prometheus.io/docs/prometheus/latest/getting_started/
+- Prometheus metric types: https://prometheus.io/docs/concepts/metric_types/
+- Prometheus query functions: https://prometheus.io/docs/prometheus/latest/querying/functions/
+- Prometheus exporters: https://prometheus.io/docs/instrumenting/exporters/
+- node_exporter: https://github.com/prometheus/node_exporter
+- llama.cpp server: https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md
+- vLLM Prometheus and Grafana: https://github.com/vllm-project/vllm/blob/main/examples/observability/prometheus_grafana/README.md
+- vLLM metrics design: https://github.com/vllm-project/vllm/blob/main/docs/design/metrics.md
+- vLLM production metrics: https://github.com/vllm-project/vllm/blob/main/docs/usage/metrics.md
+- Ollama API usage: https://docs.ollama.com/api/usage
+- Ollama list running models: https://docs.ollama.com/api/ps
+- Ollama API introduction: https://docs.ollama.com/api
+- ollama/ollama pull 16998: https://github.com/ollama/ollama/pull/16998
+- ollama/ollama pull 18508: https://github.com/ollama/ollama/pull/18508
+- DCGM Exporter Metrics: https://docs.nvidia.com/datacenter/dcgm/latest/reference/dcgm-exporter-metrics.html
+- NVIDIA/dcgm-exporter: https://github.com/NVIDIA/dcgm-exporter

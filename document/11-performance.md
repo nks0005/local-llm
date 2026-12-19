@@ -49,6 +49,8 @@ GPU 적재:
 
 공개 리더보드의 tokens/s는 측정 기계와 런타임이 다르면 내 컴퓨터의 숫자가 아닙니다. 내 하드웨어에서 다시 잽니다.
 
+실행 중인 최근 속도와 메모리를 계속 보는 화면은 [대시보드](13-dashboard.md)에 있습니다. 그 화면의 tokens/s는 그때 들어온 요청의 길이에서 나온 값이라, 여기의 `llama-bench` 숫자와 나란히 두지 않습니다.
+
 ## 출처
 
 - [llama.cpp llama-bench](https://github.com/ggml-org/llama.cpp/blob/master/tools/llama-bench/README.md)
