@@ -1,0 +1,20 @@
+# secrets
+.env
+.env.*
+*.pem
+*.key
+
+# model weights and caches
+models/
+*.gguf
+*.safetensors
+*.bin
+.cache/
+__pycache__/
+.venv/
+venv/
+
+# editor
+.DS_Store
+.idea/
+.vscode/
