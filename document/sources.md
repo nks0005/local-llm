@@ -1,6 +1,6 @@
 # 출처
 
-문서에 사용한 1차 출처입니다. 확인일: 2026-12-19. 대시보드 절은 2026-12-20에 확인했습니다.
+문서에 사용한 1차 출처입니다. 확인일: 2026-12-19. 대시보드 절은 2026-12-20, 모델 절은 2026-12-21에 확인했습니다.
 
 ## 런타임
 
@@ -54,3 +54,21 @@
 - ollama/ollama pull 18508: https://github.com/ollama/ollama/pull/18508
 - DCGM Exporter Metrics: https://docs.nvidia.com/datacenter/dcgm/latest/reference/dcgm-exporter-metrics.html
 - NVIDIA/dcgm-exporter: https://github.com/NVIDIA/dcgm-exporter
+
+## 모델
+
+- Qwen Hugging Face: https://huggingface.co/Qwen
+- Qwen4 collection: https://huggingface.co/collections/Qwen/qwen4
+- Qwen4-35B-A3B: https://huggingface.co/Qwen/Qwen4-35B-A3B
+- Qwen4-35B-A3B LICENSE: https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/main/LICENSE
+- QwenLM/qwen4: https://github.com/QwenLM/qwen4
+- Qwen research: https://qwen.ai/research
+- ggml-org Qwen4 GGUF: https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF
+- llama.cpp Qwen4 support: https://github.com/ggml-org/llama.cpp/pull/33626
+- Ollama qwen4: https://ollama.com/library/qwen4
+- Ollama qwen3.8: https://ollama.com/library/qwen3.8
+- Ollama qwen3.5: https://ollama.com/library/qwen3.5
+- Qwen3.8-27B: https://huggingface.co/Qwen/Qwen3.8-27B
+- Qwen3.5-0.8B: https://huggingface.co/Qwen/Qwen3.5-0.8B
+- Qwen3.5-2B: https://huggingface.co/Qwen/Qwen3.5-2B
+- Qwen3-Coder-30B-A3B-Instruct: https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct
