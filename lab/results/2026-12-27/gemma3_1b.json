@@ -1,0 +1,254 @@
+{
+ "model": "gemma3:1b",
+ "vocab": {
+  "arch": "gemma3",
+  "tokenizer": "llama",
+  "pre": "default",
+  "vocab": 262144,
+  "embedding_length": 1152,
+  "parameter_count": 999885952,
+  "embedding_share": 0.302,
+  "scripts": {
+   "special_or_byte": 6670,
+   "latin": 150542,
+   "symbol_space_digit": 8788,
+   "other_letter": 67349,
+   "kana": 4057,
+   "hangul": 4678,
+   "han": 20060
+  },
+  "hangul_share": 0.0178,
+  "hangul_single_syllables": 1733,
+  "capabilities": [
+   "completion"
+  ],
+  "quantization": "Q4_K_M"
+ },
+ "efficiency": {
+  "ko_chars": 362,
+  "ko_tokens": 191,
+  "ko_chars_per_token": 1.9,
+  "en_chars": 829,
+  "en_tokens": 167,
+  "en_chars_per_token": 4.96,
+  "ko_over_en_tokens": 1.14
+ },
+ "accuracy": {
+  "ko": 12,
+  "en": 19,
+  "rows": [
+   {
+    "ko": {
+     "ok": true,
+     "answer": "서울"
+    },
+    "en": {
+     "ok": true,
+     "answer": "Seoul."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "도쿄"
+    },
+    "en": {
+     "ok": true,
+     "answer": "Tokyo."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "파리"
+    },
+    "en": {
+     "ok": true,
+     "answer": "Paris."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "물의 화학식은 H₂O입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "H₂O"
+    }
+   },
+   {
+    "ko": {
+     "ok": false,
+     "answer": "태양 바다"
+    },
+    "en": {
+     "ok": true,
+     "answer": "The Pacific Ocean."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "365"
+    },
+    "en": {
+     "ok": true,
+     "answer": "365"
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "목성"
+    },
+    "en": {
+     "ok": true,
+     "answer": "Jupiter."
+    }
+   },
+   {
+    "ko": {
+     "ok": false,
+     "answer": "로미오와 줄리엣"
+    },
+    "en": {
+     "ok": true,
+     "answer": "Hamlet"
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "세종대왕"
+    },
+    "en": {
+     "ok": true,
+     "answer": "King Sejong I."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "에베레스트"
+    },
+    "en": {
+     "ok": true,
+     "answer": "Mount Everest"
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "약 36.5도."
+    },
+    "en": {
+     "ok": true,
+     "answer": "Approximately 37 degrees Celsius."
+    }
+   },
+   {
+    "ko": {
+     "ok": false,
+     "answer": "탄소, 수소, 산소"
+    },
+    "en": {
+     "ok": true,
+     "answer": "Carbon dioxide."
+    }
+   },
+   {
+    "ko": {
+     "ok": false,
+     "answer": "조선민중섬"
+    },
+    "en": {
+     "ok": true,
+     "answer": "Jeju Island"
+    }
+   },
+   {
+    "ko": {
+     "ok": false,
+     "answer": "철갑선은 이순신 장군이 쓴 '철갑'이라는 책에 등장하며, 조선 시대의 철강 기술을 바탕으로 한 철갑선입니다."
+    },
+    "en": {
+     "ok": false,
+     "answer": "The Admiral’s flagship, the *Heungdo*, was heavily armored."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "56"
+    },
+    "en": {
+     "ok": true,
+     "answer": "56"
+    }
+   },
+   {
+    "ko": {
+     "ok": false,
+     "answer": "알베르트 모리현"
+    },
+    "en": {
+     "ok": true,
+     "answer": "Leonardo da Vinci"
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "알베르트 아인슈타인"
+    },
+    "en": {
+     "ok": true,
+     "answer": "Albert Einstein"
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "배추, 무, 깍두기, 양파, 마늘, 고춧가루"
+    },
+    "en": {
+     "ok": true,
+     "answer": "Napa cabbage."
+    }
+   },
+   {
+    "ko": {
+     "ok": false,
+     "answer": "1기압에서 물은 60도."
+    },
+    "en": {
+     "ok": true,
+     "answer": "100°C"
+    }
+   },
+   {
+    "ko": {
+     "ok": false,
+     "answer": "아프리카 대서양"
+    },
+    "en": {
+     "ok": true,
+     "answer": "The Nile River."
+    }
+   }
+  ]
+ },
+ "speed": {
+  "ko": {
+   "tokens_per_s": 39.65,
+   "chars_per_s": 61.8,
+   "chars_per_token": 1.56
+  },
+  "en": {
+   "tokens_per_s": 38.58,
+   "chars_per_s": 193.05,
+   "chars_per_token": 5.0
+  }
+ }
+}

@@ -1,0 +1,255 @@
+{
+ "model": "exaone3.5:2.4b",
+ "vocab": {
+  "arch": "exaone",
+  "tokenizer": "gpt2",
+  "pre": "exaone",
+  "vocab": 102400,
+  "embedding_length": 2560,
+  "parameter_count": 2667471400,
+  "embedding_share": 0.098,
+  "scripts": {
+   "special_or_byte": 362,
+   "symbol_space_digit": 2838,
+   "latin": 59726,
+   "partial_bytes": 1350,
+   "hangul": 34112,
+   "other_letter": 1202,
+   "kana": 712,
+   "han": 2098
+  },
+  "hangul_share": 0.3331,
+  "hangul_single_syllables": 1715,
+  "capabilities": [
+   "completion"
+  ],
+  "quantization": "Q4_K_M"
+ },
+ "efficiency": {
+  "ko_chars": 362,
+  "ko_tokens": 159,
+  "ko_chars_per_token": 2.28,
+  "en_chars": 829,
+  "en_tokens": 169,
+  "en_chars_per_token": 4.91,
+  "ko_over_en_tokens": 0.94
+ },
+ "accuracy": {
+  "ko": 19,
+  "en": 20,
+  "rows": [
+   {
+    "ko": {
+     "ok": true,
+     "answer": "서울입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "Seoul"
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "도쿄입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "Tokyo"
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "파리입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "Paris"
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "물의 화학식은 **H2O**입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "H2O"
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "지구에서 가장 큰 바다, 즉 태평양입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "The largest ocean on Earth is the Pacific Ocean."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "365일"
+    },
+    "en": {
+     "ok": true,
+     "answer": "365"
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "태양계에서 가장 큰 행성은 **목성**입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "The largest planet in our solar system is Jupiter."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "\"햄릿\"입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "Hamlet"
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "세종대왕이 한글을 창제한 왕입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "King Sejong created Hangul in 1446."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "세계에서 가장 높은 산은 에베레스트 산으로, 높이는 약 8,848미터입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "Mount Everest, standing at approximately 8,848 meters (29,029 feet), is recognized as the highest mountain above sea level globally."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "사람의 정상 체온은 약 **36.5°C** 입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "Normal human body temperature averages approximately **37°C**."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "식물은 **이산화탄소 (CO2)**와 **태양광 에너지**를 사용하여 광합성을 진행합니다. 주요 기체는 CO2입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "Plants primarily use carbon dioxide (CO2) and water (H2O) for photosynthesis, with sunlight providing the energy needed to convert these into glucose and oxygen."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "제주도입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "Jeju Island is the largest island in South Korea."
+    }
+   },
+   {
+    "ko": {
+     "ok": false,
+     "answer": "이순신 장군이 직접 쓴 것으로 널리 알려진 철갑선 관련 문헌은 **\"해전록\"**입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "Admiral Yi Sun-sin is famously associated with the **turreted warship known as the Geobukseon** (also called turtle ship)."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "56"
+    },
+    "en": {
+     "ok": true,
+     "answer": "56"
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "레오나르도 다 빈치가 모나리자를 그렸습니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "Leonardo da Vinci painted the Mona Lisa."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "상대성 이론을 발표한 과학자는 **알베르트 아인슈타인**입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "Albert Einstein published the theory of relativity."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "배추김치의 주재료는 **배추**입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "The main ingredient of baechu kimchi is **baechu (Korean napa cabbage)**."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "물이 1기압에서 끓는 온도는 **100°C**입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "Water boils at **100°C** at standard atmospheric pressure (1 atm)."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "나일강"
+    },
+    "en": {
+     "ok": true,
+     "answer": "The Nile River is often referred to as the longest river in the world, stretching approximately 6,650 kilometers (4,130 miles)."
+    }
+   }
+  ]
+ },
+ "speed": {
+  "ko": {
+   "tokens_per_s": 24.01,
+   "chars_per_s": 48.52,
+   "chars_per_token": 2.02
+  },
+  "en": {
+   "tokens_per_s": 24.0,
+   "chars_per_s": 128.68,
+   "chars_per_token": 5.36
+  }
+ }
+}

@@ -1,0 +1,272 @@
+{
+ "structure": {
+  "details": {
+   "parent_model": "",
+   "format": "gguf",
+   "family": "qwen3",
+   "families": [
+    "qwen3"
+   ],
+   "parameter_size": "751.63M",
+   "quantization_level": "Q4_K_M"
+  },
+  "model_info": {
+   "general.architecture": "qwen3",
+   "general.basename": "Qwen3",
+   "general.file_type": 15,
+   "general.license": "apache-2.0",
+   "general.parameter_count": 751632384,
+   "general.quantization_version": 2,
+   "general.size_label": "0.6B",
+   "general.type": "model",
+   "qwen3.attention.head_count": 16,
+   "qwen3.attention.head_count_kv": 8,
+   "qwen3.attention.key_length": 128,
+   "qwen3.attention.layer_norm_rms_epsilon": 1e-06,
+   "qwen3.attention.value_length": 128,
+   "qwen3.block_count": 28,
+   "qwen3.context_length": 40960,
+   "qwen3.embedding_length": 1024,
+   "qwen3.feed_forward_length": 3072,
+   "qwen3.rope.freq_base": 1000000,
+   "tokenizer.ggml.add_bos_token": false,
+   "tokenizer.ggml.bos_token_id": 151643,
+   "tokenizer.ggml.eos_token_id": 151645,
+   "tokenizer.ggml.model": "gpt2",
+   "tokenizer.ggml.padding_token_id": 151643,
+   "tokenizer.ggml.pre": "qwen2"
+  },
+  "computed": {
+   "head_dim": 128,
+   "kv_bytes_per_token_f16": 114688,
+   "ffn": 3072
+  }
+ },
+ "tokens": {
+  "ko": {
+   "chars": 28,
+   "utf8_bytes": 66,
+   "prompt_eval_count": 15
+  },
+  "en": {
+   "chars": 36,
+   "utf8_bytes": 36,
+   "prompt_eval_count": 10
+  },
+  "ko_repeat": {
+   "chars": 116,
+   "utf8_bytes": 268,
+   "prompt_eval_count": 61
+  },
+  "ko_with_template": {
+   "prompt_eval_count": 31
+  },
+  "pieces": [
+   "토크",
+   "나",
+   "이",
+   "저",
+   "는",
+   " 한국",
+   "어",
+   "를",
+   " 이렇게",
+   " 나",
+   "눕",
+   "니다",
+   ".",
+   " 토크",
+   "나",
+   "이",
+   "저",
+   "는",
+   " English",
+   "을",
+   " 이",
+   "처럼",
+   " 분",
+   "리",
+   "합니다",
+   "."
+  ]
+ },
+ "probs": {
+  "steps": [
+   {
+    "chosen": " ",
+    "p": 0.0779,
+    "top": [
+     [
+      " ",
+      0.0779
+     ],
+     [
+      " 중국",
+      0.0654
+     ],
+     [
+      " 도",
+      0.0307
+     ],
+     [
+      " 무엇",
+      0.0274
+     ],
+     [
+      " 제",
+      0.0273
+     ]
+    ]
+   },
+   {
+    "chosen": "2",
+    "p": 0.4511,
+    "top": [
+     [
+      "2",
+      0.4511
+     ],
+     [
+      "1",
+      0.3698
+     ],
+     [
+      "3",
+      0.0617
+     ],
+     [
+      "5",
+      0.0246
+     ],
+     [
+      "4",
+      0.0221
+     ]
+    ]
+   },
+   {
+    "chosen": "0",
+    "p": 0.9553,
+    "top": [
+     [
+      "0",
+      0.9553
+     ],
+     [
+      "1",
+      0.0042
+     ],
+     [
+      "월",
+      0.0036
+     ],
+     [
+      "5",
+      0.0035
+     ],
+     [
+      "개",
+      0.0034
+     ]
+    ]
+   },
+   {
+    "chosen": "2",
+    "p": 0.5993,
+    "top": [
+     [
+      "2",
+      0.5993
+     ],
+     [
+      "1",
+      0.2733
+     ],
+     [
+      "0",
+      0.0762
+     ],
+     [
+      "3",
+      0.0277
+     ],
+     [
+      "4",
+      0.0084
+     ]
+    ]
+   }
+  ],
+  "samples": {
+   "0": [
+    " 대한 정보를 수집하는 방법은 무엇인가요?",
+    " 대한 정보를 수집하는 방법은 무엇인가요?",
+    " 대한 정보를 수집하는 방법은 무엇인가요?",
+    " 대한 정보를 수집하는 방법은 무엇인가요?"
+   ],
+   "1.0": [
+    " 비롯된 화학적 성분을 활용한",
+    " 있어 해양운반의 역할과 기능을",
+    " 기한되어 있는 것이 아니라면, 전기 소비",
+    " 대한 기록이 되는 과정에서, 전"
+   ],
+   "1.5": [
+    " 있었지만 전자기파로 전달받았고",
+    " 있어 해양운반의 주된 동물은 무엇",
+    " 헤쳐져 있던 약 66",
+    " 대한 흐름을 설명하는 를 위한"
+   ]
+  }
+ },
+ "speed": [
+  {
+   "prompt_tokens": 20,
+   "cached": 0,
+   "prefill_ms": 70,
+   "prefill_tps": 287.3,
+   "gen_tokens": 64,
+   "gen_tps": 64.6
+  },
+  {
+   "prompt_tokens": 325,
+   "cached": 1,
+   "prefill_ms": 970,
+   "prefill_tps": 335.1,
+   "gen_tokens": 64,
+   "gen_tps": 48.1
+  },
+  {
+   "prompt_tokens": 1285,
+   "cached": 1,
+   "prefill_ms": 4668,
+   "prefill_tps": 275.3,
+   "gen_tokens": 64,
+   "gen_tps": 30.8
+  },
+  {
+   "prompt_tokens": 2566,
+   "cached": 1,
+   "prefill_ms": 12002,
+   "prefill_tps": 213.8,
+   "gen_tokens": 64,
+   "gen_tps": 20.0
+  }
+ ],
+ "kv_memory": [
+  {
+   "num_ctx": 2048,
+   "size_bytes": 783663757,
+   "context_length": 2048
+  },
+  {
+   "num_ctx": 8192,
+   "size_bytes": 1532367993,
+   "context_length": 8192
+  },
+  {
+   "num_ctx": 16384,
+   "size_bytes": 2488669305,
+   "context_length": 16384
+  }
+ ]
+}

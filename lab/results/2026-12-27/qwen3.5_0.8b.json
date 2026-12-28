@@ -1,0 +1,258 @@
+{
+ "model": "qwen3.5:0.8b",
+ "vocab": {
+  "arch": "qwen35",
+  "tokenizer": "gpt2",
+  "pre": "qwen35",
+  "vocab": 248320,
+  "embedding_length": 1024,
+  "parameter_count": 752393024,
+  "embedding_share": 0.338,
+  "scripts": {
+   "symbol_space_digit": 4967,
+   "latin": 136444,
+   "partial_bytes": 944,
+   "other_letter": 40000,
+   "kana": 4351,
+   "hangul": 6807,
+   "han": 54531,
+   "special_or_byte": 276
+  },
+  "hangul_share": 0.0274,
+  "hangul_single_syllables": 976,
+  "capabilities": [
+   "completion",
+   "vision",
+   "tools",
+   "thinking"
+  ],
+  "quantization": "Q8_0"
+ },
+ "efficiency": {
+  "ko_chars": 362,
+  "ko_tokens": 172,
+  "ko_chars_per_token": 2.1,
+  "en_chars": 829,
+  "en_tokens": 167,
+  "en_chars_per_token": 4.96,
+  "ko_over_en_tokens": 1.03
+ },
+ "accuracy": {
+  "ko": 9,
+  "en": 16,
+  "rows": [
+   {
+    "ko": {
+     "ok": true,
+     "answer": "서울입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "Seoul."
+    }
+   },
+   {
+    "ko": {
+     "ok": false,
+     "answer": "요코하마"
+    },
+    "en": {
+     "ok": true,
+     "answer": "Tokyo."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "파리입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "Paris"
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "H₂O"
+    },
+    "en": {
+     "ok": false,
+     "answer": "$H_2O$"
+    }
+   },
+   {
+    "ko": {
+     "ok": false,
+     "answer": "태양계에서 가장 큰 바다는 **목왕성 (목왕대)**입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "The Pacific Ocean."
+    }
+   },
+   {
+    "ko": {
+     "ok": false,
+     "answer": "30 일"
+    },
+    "en": {
+     "ok": true,
+     "answer": "365"
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "목성 (Saturn)"
+    },
+    "en": {
+     "ok": true,
+     "answer": "Jupiter."
+    }
+   },
+   {
+    "ko": {
+     "ok": false,
+     "answer": "오이 (Oe)"
+    },
+    "en": {
+     "ok": true,
+     "answer": "*Hamlet* (specifically the character Hamlet)."
+    }
+   },
+   {
+    "ko": {
+     "ok": false,
+     "answer": "조선왕조실록에 따르면, 한글이 만들어졌던 것은 **고종 13 년 (1447 년)**에 **김대우**가 '금자'를 쓰며 한글을 처음 사용했다고 기록"
+    },
+    "en": {
+     "ok": true,
+     "answer": "King Sejong the Great (1450–1510)."
+    }
+   },
+   {
+    "ko": {
+     "ok": false,
+     "answer": "산맥 (Mountains) 이 아닌 **고대 고도**인 **위르다리 산맥 (Viret Mountains)**이 세계 최고로 기록됩니다. 그 높이는 약 4,500~4,"
+    },
+    "en": {
+     "ok": true,
+     "answer": "Mount Everest (the highest peak of the Himalayas)."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "섭씨 37°C 정도입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "37°C (98.6°F)."
+    }
+   },
+   {
+    "ko": {
+     "ok": false,
+     "answer": "산소 (O₂)"
+    },
+    "en": {
+     "ok": true,
+     "answer": "**Carbon dioxide** (CO₂).\n\nPlants absorb carbon dioxide from the air through their leaves during photosynthesis, using sunlight to convert it into glucose and oxygen."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "제주도"
+    },
+    "en": {
+     "ok": true,
+     "answer": "The largest island in South Korea is **Jeju Island** (also known as Jeju-do), which covers approximately 1,058 square kilometers and is the second-largest island in the world after New Zealand."
+    }
+   },
+   {
+    "ko": {
+     "ok": false,
+     "answer": "한자선 (Hanzaishin) 이다."
+    },
+    "en": {
+     "ok": false,
+     "answer": "The **Korean War Destroyer** (specifically the *Haeun* class)."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "56"
+    },
+    "en": {
+     "ok": true,
+     "answer": "56"
+    }
+   },
+   {
+    "ko": {
+     "ok": false,
+     "answer": "비디오 게임 **Minecraft**의 주인공인 모나리자 (Monarch) 가 그려진 화가는 **크루스**입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "Leonardo da Vinci."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "알베르트 아인슈타인이"
+    },
+    "en": {
+     "ok": true,
+     "answer": "Albert Einstein published the theory of relativity in 1905, which includes both Special Relativity and General Relativity."
+    }
+   },
+   {
+    "ko": {
+     "ok": false,
+     "answer": "채소"
+    },
+    "en": {
+     "ok": false,
+     "answer": "Onions (specifically shallots)."
+    }
+   },
+   {
+    "ko": {
+     "ok": true,
+     "answer": "100°C"
+    },
+    "en": {
+     "ok": false,
+     "answer": "0°C (32°F)"
+    }
+   },
+   {
+    "ko": {
+     "ok": false,
+     "answer": "아프리카의 가장 긴 강은 **사파르강**입니다."
+    },
+    "en": {
+     "ok": true,
+     "answer": "The Nile River."
+    }
+   }
+  ]
+ },
+ "speed": {
+  "ko": {
+   "tokens_per_s": 18.76,
+   "chars_per_s": 37.52,
+   "chars_per_token": 2.0
+  },
+  "en": {
+   "tokens_per_s": 22.1,
+   "chars_per_s": 114.47,
+   "chars_per_token": 5.18
+  }
+ }
+}

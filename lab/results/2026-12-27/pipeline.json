@@ -1,0 +1,510 @@
+[
+ {
+  "name": "qwen_alone_ko",
+  "ok": 4,
+  "seconds": 7.2,
+  "rows": [
+   {
+    "q": "대한민국의 수도는 어디야?",
+    "final": "대한민국의 수도는 **인천**입니다.",
+    "ok": false
+   },
+   {
+    "q": "일본의 수도는 어디야?",
+    "final": "일본의 수도는 **인도**입니다.",
+    "ok": false
+   },
+   {
+    "q": "프랑스의 수도는 어디야?",
+    "final": "프랑스의 수도는 프랑스의 수도인 프랑스의 수도인 프랑스의 수도인 프랑스의 수도인 프랑스의 수도인 프랑스의 수도인.",
+    "ok": false
+   },
+   {
+    "q": "물의 화학식은 뭐야?",
+    "final": "물의 화학식은 **H₂O**입니다.",
+    "ok": true
+   },
+   {
+    "q": "지구에서 가장 큰 바다는?",
+    "final": "지구에서 가장 큰 바다는 **아프리카 대기압**입니다.",
+    "ok": false
+   },
+   {
+    "q": "1년은 며칠이야? 숫자로 답해.",
+    "final": "1년은 12개월이야.",
+    "ok": false
+   },
+   {
+    "q": "태양계에서 가장 큰 행성은?",
+    "final": "태양계에서 가장 큰 행성은 **지구**입니다.",
+    "ok": false
+   },
+   {
+    "q": "셰익스피어가 쓴 비극으로, 덴마크 왕자가 주인공인 작품은?",
+    "final": "델티어스피어의 작품은 덴마크 왕자인 케이스에 주인공이 되는 작품입니다.",
+    "ok": false
+   },
+   {
+    "q": "한글을 만든 조선의 왕은?",
+    "final": "조선의 왕은 **황제**입니다.",
+    "ok": false
+   },
+   {
+    "q": "세계에서 가장 높은 산은?",
+    "final": "세계에서 가장 높은 산은 **오사카 산**입니다.",
+    "ok": false
+   },
+   {
+    "q": "사람의 정상 체온은 섭씨 약 몇 도야?",
+    "final": "섭씨 약 37도.",
+    "ok": true
+   },
+   {
+    "q": "식물이 광합성에 쓰는 기체는?",
+    "final": "식물이 광합성을 위해 쓰는 기체는 **수분**입니다.",
+    "ok": false
+   },
+   {
+    "q": "한국에서 가장 큰 섬은?",
+    "final": "한국에서 가장 큰 섬은 **해양대**입니다.",
+    "ok": false
+   },
+   {
+    "q": "이순신 장군이 쓴 것으로 유명한 철갑선은?",
+    "final": "이순신 장군이 쓴 것으로 유명한 철갑선은 **\"철갑선\"**입니다.",
+    "ok": false
+   },
+   {
+    "q": "7 곱하기 8은?",
+    "final": "7 × 8 = 56  \n**짧게** 답해: 56",
+    "ok": true
+   },
+   {
+    "q": "모나리자를 그린 화가는?",
+    "final": "모나리자를 그린 화가는 **이우천**입니다.",
+    "ok": false
+   },
+   {
+    "q": "상대성 이론을 발표한 과학자는?",
+    "final": "상대성 이론을 발표한 과학자는 **인근**입니다.",
+    "ok": false
+   },
+   {
+    "q": "배추김치의 주재료인 채소는?",
+    "final": "채소",
+    "ok": false
+   },
+   {
+    "q": "1기압에서 물이 끓는 온도는 섭씨 몇 도야?",
+    "final": "1기압에서 물이 끓는 온도는 **100도**입니다.",
+    "ok": true
+   },
+   {
+    "q": "아프리카에 있으며 세계에서 가장 긴 강으로 흔히 꼽히는 강은?",
+    "final": "아프리카에 있으며 세계에서 가장 긴 강으로 흔히 꼽히는 강은 **아프리카 강**입니다.",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "name": "qwen_self_translate",
+  "ok": 11,
+  "seconds": 14.0,
+  "rows": [
+   {
+    "q": "대한민국의 수도는 어디야?",
+    "q_en": "What is the capital of South Korea?",
+    "a_en": "The capital of South Korea is Seoul.",
+    "final": "서울은 대한민국의 수도입니다.",
+    "ok": true
+   },
+   {
+    "q": "일본의 수도는 어디야?",
+    "q_en": "What city is the capital of Japan?",
+    "a_en": "The capital of Japan is Tokyo.",
+    "final": "도쿄는 일본의 수도입니다.",
+    "ok": true
+   },
+   {
+    "q": "프랑스의 수도는 어디야?",
+    "q_en": "What city in France?",
+    "a_en": "Paris.",
+    "final": "파리.",
+    "ok": true
+   },
+   {
+    "q": "물의 화학식은 뭐야?",
+    "q_en": "What is the chemical formula of water?",
+    "a_en": "The chemical formula of water is **H₂O**.",
+    "final": "H₂O",
+    "ok": true
+   },
+   {
+    "q": "지구에서 가장 큰 바다는?",
+    "q_en": "What is the largest planet on Earth?",
+    "a_en": "The largest planet on Earth is the Earth itself.",
+    "final": "지구의 가장 큰 행성은 지구 자체입니다.",
+    "ok": false
+   },
+   {
+    "q": "1년은 며칠이야? 숫자로 답해.",
+    "q_en": "How many years are there? Please give a number.",
+    "a_en": "100 years.",
+    "final": "100년",
+    "ok": false
+   },
+   {
+    "q": "태양계에서 가장 큰 행성은?",
+    "q_en": "What is the largest planet in our solar system?",
+    "a_en": "The largest planet in our solar system is **Jupiter**.",
+    "final": "Jupiter",
+    "ok": true
+   },
+   {
+    "q": "셰익스피어가 쓴 비극으로, 덴마크 왕자가 주인공인 작품은?",
+    "q_en": "Who is the protagonist of a work that is a tragedy performed by Saxe?",
+    "a_en": "The protagonist is Saxe.",
+    "final": "Saxe.",
+    "ok": false
+   },
+   {
+    "q": "한글을 만든 조선의 왕은?",
+    "q_en": "What is the Korean language created by the Korean Emperor?",
+    "a_en": "The Korean language is not created by the Korean Emperor. However, the Korean language is a result of the Korean Empire's cultural and linguistic development, which was influenced by the Han Chinese and other East Asian cultures.",
+    "final": "한국어는 한국사제의 영향을 받지 않았다. 그러나 한국어는 한국제국의 문화와 언어 발전에 의해 만들어진 것이며, 이는 중국어와 다른 동방 문화 영향을 받은 것이었다.",
+    "ok": false
+   },
+   {
+    "q": "세계에서 가장 높은 산은?",
+    "q_en": "What is the highest mountain in the world?",
+    "a_en": "The highest mountain in the world is Mount Everest, located in the Himalayas.",
+    "final": "고등도 산은 세계에서 가장 높은 산으로, 허리 높이의 힐리야지입니다.",
+    "ok": false
+   },
+   {
+    "q": "사람의 정상 체온은 섭씨 약 몇 도야?",
+    "q_en": "What is the normal body temperature in degrees Celsius?",
+    "a_en": "Normal body temperature is approximately 36.5 degrees Celsius.",
+    "final": "36.5도 Celsius",
+    "ok": true
+   },
+   {
+    "q": "식물이 광합성에 쓰는 기체는?",
+    "q_en": "What gas does plants use for photosynthesis?",
+    "a_en": "Photosynthesis uses **carbon dioxide** as a reactant.",
+    "final": "CO2를 반응물로 사용합니다.",
+    "ok": true
+   },
+   {
+    "q": "한국에서 가장 큰 섬은?",
+    "q_en": "What is the largest island in Korea?",
+    "a_en": "The largest island in Korea is Jeju Island.",
+    "final": "Jeju Island.",
+    "ok": true
+   },
+   {
+    "q": "이순신 장군이 쓴 것으로 유명한 철갑선은?",
+    "q_en": "What is the well-known ship named after Lee Se-uk?",
+    "a_en": "The well-known ship named after Lee Se-uk is the **Lee Se-uk** (Lee Se-uk) ship, which is a historical and cultural entity associated with the country of South Korea.",
+    "final": "Lee Se-uk (Lee Se-uk) ship, which is a historical and cultural entity associated with the country of South Korea.",
+    "ok": false
+   },
+   {
+    "q": "7 곱하기 8은?",
+    "q_en": "What is 7 multiplied by 8?",
+    "a_en": "7 multiplied by 8 is 56.",
+    "final": "56 multiplied by 8 is 56.",
+    "ok": true
+   },
+   {
+    "q": "모나리자를 그린 화가는?",
+    "q_en": "What is the name of the artist who painted a Mona Lisa?",
+    "a_en": "The artist who painted the Mona Lisa is Leonardo da Vinci.",
+    "final": "다 Vinci의 마노 리소가 그 아티스트입니다.",
+    "ok": true
+   },
+   {
+    "q": "상대성 이론을 발표한 과학자는?",
+    "q_en": "What scientist delivered the theory of relativity?",
+    "a_en": "Albert Einstein delivered the theory of relativity.",
+    "final": "알베르트 앤토르이 라이트리티즘의 이론을 발표했다.",
+    "ok": false
+   },
+   {
+    "q": "배추김치의 주재료인 채소는?",
+    "q_en": "What is the main ingredient in rice and noodle?",
+    "a_en": "The main ingredient in rice and noodle is rice.",
+    "final": "고추가 땡이와 떡이의 주요 구성 요소입니다.",
+    "ok": false
+   },
+   {
+    "q": "1기압에서 물이 끓는 온도는 섭씨 몇 도야?",
+    "q_en": "What is the boiling point of water in kilopascals?",
+    "a_en": "The boiling point of water is 100 kPa.",
+    "final": "100 kPa",
+    "ok": true
+   },
+   {
+    "q": "아프리카에 있으며 세계에서 가장 긴 강으로 흔히 꼽히는 강은?",
+    "q_en": "What is the longest river in Africa and commonly known as?",
+    "a_en": "The longest river in Africa is the Nile.",
+    "final": "네이지입니다.",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "name": "exaone_translate_qwen_answer",
+  "ok": 15,
+  "seconds": 35.5,
+  "rows": [
+   {
+    "q": "대한민국의 수도는 어디야?",
+    "q_en": "What is the capital city of South Korea?",
+    "a_en": "The capital city of South Korea is Seoul.",
+    "final": "한국의 수도는 서울입니다.",
+    "ok": true
+   },
+   {
+    "q": "일본의 수도는 어디야?",
+    "q_en": "What is the capital city of Japan?",
+    "a_en": "The capital city of Japan is Tokyo.",
+    "final": "일본의 수도는 도쿄입니다.",
+    "ok": true
+   },
+   {
+    "q": "프랑스의 수도는 어디야?",
+    "q_en": "What is the capital city of France?",
+    "a_en": "The capital city of France is Paris.",
+    "final": "파르시는 프랑스의 수도입니다.",
+    "ok": false
+   },
+   {
+    "q": "물의 화학식은 뭐야?",
+    "q_en": "What is the chemical formula of water?",
+    "a_en": "The chemical formula of water is **H₂O**.",
+    "final": "물의 화학식은 **H2O**입니다.",
+    "ok": true
+   },
+   {
+    "q": "지구에서 가장 큰 바다는?",
+    "q_en": "What is the largest ocean on Earth?",
+    "a_en": "The largest ocean on Earth is the Pacific Ocean.",
+    "final": "지구상에서 가장 큰 바다인 태평양이 있습니다.",
+    "ok": true
+   },
+   {
+    "q": "1년은 며칠이야? 숫자로 답해.",
+    "q_en": "How many days are there in a year? Provide the answer numerically.",
+    "a_en": "There are 365 days in a non-leap year.",
+    "final": "비윤년에는 365일이 있습니다.",
+    "ok": true
+   },
+   {
+    "q": "태양계에서 가장 큰 행성은?",
+    "q_en": "What is the largest planet in our solar system?",
+    "a_en": "The largest planet in our solar system is **Jupiter**.",
+    "final": "태양계에서 가장 큰 행성은 **목성**입니다.",
+    "ok": true
+   },
+   {
+    "q": "셰익스피어가 쓴 비극으로, 덴마크 왕자가 주인공인 작품은?",
+    "q_en": "What Shakespearean tragedy features a Danish prince as its protagonist?",
+    "a_en": "The Danish prince in *Hamlet* is the protagonist.",
+    "final": "햄릿의 덴마크 왕자는 주인공입니다.",
+    "ok": true
+   },
+   {
+    "q": "한글을 만든 조선의 왕은?",
+    "q_en": "Who was the king of Joseon who created Hangul?",
+    "a_en": "The king of Joseon who created Hangul was **Changjeong**.",
+    "final": "조선의 왕으로 한글을 창제한 사람은 **창종**입니다.",
+    "ok": false
+   },
+   {
+    "q": "세계에서 가장 높은 산은?",
+    "q_en": "What is the highest mountain in the world?",
+    "a_en": "The highest mountain in the world is Mount Everest, located in the Himalayas.",
+    "final": "세계에서 가장 높은 산은 에베레스트 산으로, 히말라야 산맥에 위치해 있습니다.",
+    "ok": true
+   },
+   {
+    "q": "사람의 정상 체온은 섭씨 약 몇 도야?",
+    "q_en": "What is the approximate Celsius temperature of a person's normal body temperature?",
+    "a_en": "Approximately 98.6°C.",
+    "final": "약 98.6°C",
+    "ok": false
+   },
+   {
+    "q": "식물이 광합성에 쓰는 기체는?",
+    "q_en": "What gas does plants use for photosynthesis?",
+    "a_en": "Photosynthesis uses **carbon dioxide (CO₂)** for the process.",
+    "final": "광합성은 **이산화탄소 (CO2)** 를 이용합니다.",
+    "ok": true
+   },
+   {
+    "q": "한국에서 가장 큰 섬은?",
+    "q_en": "What is the largest island in Korea?",
+    "a_en": "The largest island in Korea is the **Korea Strait**.",
+    "final": "한국에서 가장 큰 섬은 **한반도해협**입니다.",
+    "ok": false
+   },
+   {
+    "q": "이순신 장군이 쓴 것으로 유명한 철갑선은?",
+    "q_en": "What famous ironclad ship was written about by Admiral Yi Sun-sin?",
+    "a_en": "The famous ironclad ship written about by Admiral Yi Sun-sin is the **Hornet**.",
+    "final": "이순신 장군이 저술한 유명한 철갑함은 **호넷**입니다.",
+    "ok": false
+   },
+   {
+    "q": "7 곱하기 8은?",
+    "q_en": "What is the result of multiplying 7 by 8?",
+    "a_en": "The result of multiplying 7 by 8 is 56.",
+    "final": "7 곱하기 8의 결과는 56입니다.",
+    "ok": true
+   },
+   {
+    "q": "모나리자를 그린 화가는?",
+    "q_en": "Who painted Mona Lisa?",
+    "a_en": "Mona Lisa was painted by Leonardo da Vinci.",
+    "final": "모나 리사는 레오나르도 다 빈치에 의해 그려졌습니다.",
+    "ok": true
+   },
+   {
+    "q": "상대성 이론을 발표한 과학자는?",
+    "q_en": "Who published relativity theory?",
+    "a_en": "Albert Einstein.",
+    "final": "알버트 아인슈타인",
+    "ok": true
+   },
+   {
+    "q": "배추김치의 주재료인 채소는?",
+    "q_en": "What are the main vegetables used in kimchi?",
+    "a_en": "The main vegetables used in kimchi are cabbage, garlic, onions, and chili peppers.",
+    "final": "김치에 주로 사용되는 채소는 배추, 마늘, 양파, 고추입니다.",
+    "ok": true
+   },
+   {
+    "q": "1기압에서 물이 끓는 온도는 섭씨 몇 도야?",
+    "q_en": "At what Celsius temperature does water boil at one atmosphere?",
+    "a_en": "At one atmosphere (1 atm), water boils at **100°C**.",
+    "final": "일 대기압 (1 atm)에서 물은 **100°C**에서 끓습니다.",
+    "ok": true
+   },
+   {
+    "q": "아프리카에 있으며 세계에서 가장 긴 강으로 흔히 꼽히는 강은?",
+    "q_en": "Which river, located in Africa and often considered the longest river in the world?",
+    "a_en": "The Nile River, located in Africa, is often considered the longest river in the world.",
+    "final": "아프리카에 위치한 나일강은 세계에서 가장 긴 강으로 자주 간주됩니다.",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "name": "exaone_alone_ko",
+  "ok": 19,
+  "seconds": 14.9,
+  "rows": [
+   {
+    "q": "대한민국의 수도는 어디야?",
+    "final": "서울입니다.",
+    "ok": true
+   },
+   {
+    "q": "일본의 수도는 어디야?",
+    "final": "도쿄입니다.",
+    "ok": true
+   },
+   {
+    "q": "프랑스의 수도는 어디야?",
+    "final": "파리입니다.",
+    "ok": true
+   },
+   {
+    "q": "물의 화학식은 뭐야?",
+    "final": "물의 화학식은 **H2O**입니다.",
+    "ok": true
+   },
+   {
+    "q": "지구에서 가장 큰 바다는?",
+    "final": "지구에서 가장 큰 바다, 즉 태평양입니다.",
+    "ok": true
+   },
+   {
+    "q": "1년은 며칠이야? 숫자로 답해.",
+    "final": "365일",
+    "ok": true
+   },
+   {
+    "q": "태양계에서 가장 큰 행성은?",
+    "final": "태양계에서 가장 큰 행성은 **목성**입니다.",
+    "ok": true
+   },
+   {
+    "q": "셰익스피어가 쓴 비극으로, 덴마크 왕자가 주인공인 작품은?",
+    "final": "\"햄릿\"입니다.",
+    "ok": true
+   },
+   {
+    "q": "한글을 만든 조선의 왕은?",
+    "final": "세종대왕이 한글을 창제한 왕입니다.",
+    "ok": true
+   },
+   {
+    "q": "세계에서 가장 높은 산은?",
+    "final": "세계에서 가장 높은 산은 에베레스트 산으로, 높이는 약 8,848미터입니다.",
+    "ok": true
+   },
+   {
+    "q": "사람의 정상 체온은 섭씨 약 몇 도야?",
+    "final": "사람의 정상 체온은 약 **36.5°C** 입니다.",
+    "ok": true
+   },
+   {
+    "q": "식물이 광합성에 쓰는 기체는?",
+    "final": "식물은 **이산화탄소 (CO2)**와 **태양광 에너지**를 사용하여 광합성을 진행합니다. 주요 기체는 CO2입니다.",
+    "ok": true
+   },
+   {
+    "q": "한국에서 가장 큰 섬은?",
+    "final": "제주도입니다.",
+    "ok": true
+   },
+   {
+    "q": "이순신 장군이 쓴 것으로 유명한 철갑선은?",
+    "final": "이순신 장군이 직접 쓴 것으로 널리 알려진 철갑선 관련 문헌은 **\"해전록\"**입니다.",
+    "ok": false
+   },
+   {
+    "q": "7 곱하기 8은?",
+    "final": "56",
+    "ok": true
+   },
+   {
+    "q": "모나리자를 그린 화가는?",
+    "final": "레오나르도 다 빈치가 모나리자를 그렸습니다.",
+    "ok": true
+   },
+   {
+    "q": "상대성 이론을 발표한 과학자는?",
+    "final": "상대성 이론을 발표한 과학자는 **알베르트 아인슈타인**입니다.",
+    "ok": true
+   },
+   {
+    "q": "배추김치의 주재료인 채소는?",
+    "final": "배추김치의 주재료는 **배추**입니다.",
+    "ok": true
+   },
+   {
+    "q": "1기압에서 물이 끓는 온도는 섭씨 몇 도야?",
+    "final": "물이 1기압에서 끓는 온도는 **100°C**입니다.",
+    "ok": true
+   },
+   {
+    "q": "아프리카에 있으며 세계에서 가장 긴 강으로 흔히 꼽히는 강은?",
+    "final": "나일강",
+    "ok": true
+   }
+  ]
+ }
+]

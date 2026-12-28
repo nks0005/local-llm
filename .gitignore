@@ -14,6 +14,9 @@ __pycache__/
 .venv/
 venv/
 
+# personal notes
+document/map/load.md
+
 # editor
 .DS_Store
 .idea/
