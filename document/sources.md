@@ -55,6 +55,20 @@
 - DCGM Exporter Metrics: https://docs.nvidia.com/datacenter/dcgm/latest/reference/dcgm-exporter-metrics.html
 - NVIDIA/dcgm-exporter: https://github.com/NVIDIA/dcgm-exporter
 
+## 토크나이저
+
+확인일: 2026-12-29.
+
+- Sennrich et al., BPE: https://arxiv.org/abs/1508.07909
+- Kudo and Richardson, SentencePiece: https://arxiv.org/abs/1808.06226
+- Petrov et al., tokenizer unfairness: https://arxiv.org/abs/2305.15425
+- Takase et al., large vocabulary: https://arxiv.org/abs/2406.16508
+- Tao et al., scaling laws with vocabulary: https://arxiv.org/abs/2407.13623
+- Chung et al., vocabulary frequency imbalance: https://arxiv.org/abs/2508.15390
+- Huang et al., over-tokenized transformer: https://arxiv.org/abs/2501.16975
+- Thunder-Tok: https://arxiv.org/abs/2506.15138
+- Language-specific tokenizer, Korean: https://arxiv.org/abs/2502.12560
+
 ## 모델
 
 - Qwen Hugging Face: https://huggingface.co/Qwen
