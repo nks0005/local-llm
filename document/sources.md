@@ -69,6 +69,22 @@
 - Thunder-Tok: https://arxiv.org/abs/2506.15138
 - Language-specific tokenizer, Korean: https://arxiv.org/abs/2502.12560
 
+새 단어와 어휘 확장. 확인일: 2026-12-30.
+
+- Park et al., An Empirical Study of Tokenization Strategies for Various Korean NLP Tasks: https://arxiv.org/abs/2010.02534
+- Zheng et al., NEO-BENCH: https://arxiv.org/abs/2402.12261
+- Hamilton et al., Diachronic Word Embeddings Reveal Statistical Laws of Semantic Change: https://arxiv.org/abs/1605.09096
+- Hombaiah et al., Dynamic Language Models for Continuously Evolving Content: https://arxiv.org/abs/2106.06297
+- Delobelle et al., RobBERT-2022: https://arxiv.org/abs/2211.08192
+- Huang et al., Ted-Tok: https://aclanthology.org/2026.acl-long.394/
+- Csaki et al., Efficiently Adapting Pretrained Language Models To New Languages: https://arxiv.org/abs/2311.05741
+- Dagan et al., Getting the most out of your tokenizer for pre-training and domain adaptation: https://arxiv.org/abs/2402.01035
+- Yamaguchi et al., How Can We Effectively Expand the Vocabulary of LLMs with 0.01GB of Target Language Text?: https://arxiv.org/abs/2406.11477
+- Purason et al., Teaching Old Tokenizers New Words: https://arxiv.org/abs/2512.03989
+- Smith et al., In-Place Tokenizer Expansion for Pre-trained LLMs: https://arxiv.org/abs/2607.15232
+- Minixhofer et al., Zero-Shot Tokenizer Transfer: https://arxiv.org/abs/2405.07883
+- Pagnoni et al., Byte Latent Transformer: https://arxiv.org/abs/2412.09871
+
 ## 모델
 
 - Qwen Hugging Face: https://huggingface.co/Qwen
