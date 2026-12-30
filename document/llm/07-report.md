@@ -1,6 +1,6 @@
 # 실험 보고서: 작은 모델로 확인한 LLM의 동작
 
-[LLM 원리](README.md) · 이전: [토크나이저 비교](06-tokenizer-comparison.md)
+[LLM 원리](README.md) · 이전: [토크나이저 비교](06-tokenizer-comparison.md) · 다음: [백도어 보고서](08-backdoor-report.md)
 
 01–05 문서의 설명이 실제 모델에서도 그대로 나타나는지, CPU만 있는 VM에서 작은 모델로 직접 확인한 기록입니다. 목적은 답의 품질이 아니라 구조를 이해하는 것이라, 문서 예시의 Qwen3-8B와 같은 계열인 Qwen3 0.6B를 주로 썼습니다.
 

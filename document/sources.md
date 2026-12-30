@@ -102,3 +102,49 @@
 - Qwen3.5-0.8B: https://huggingface.co/Qwen/Qwen3.5-0.8B
 - Qwen3.5-2B: https://huggingface.co/Qwen/Qwen3.5-2B
 - Qwen3-Coder-30B-A3B-Instruct: https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct
+
+## 백도어
+
+확인일: 2026-12-30.
+
+- Zhou et al. (2025), A Survey on Backdoor Threats in Large Language Models: https://arxiv.org/abs/2502.05224
+- Li et al. (2024), BackdoorLLM: https://arxiv.org/abs/2408.12798
+- Reese et al. (2026), TrojAI Final Report: https://arxiv.org/abs/2602.07152
+- OWASP LLM04:2025 Data and Model Poisoning: https://genai.owasp.org/llmrisk/llm042025-data-and-model-poisoning/
+- Gu et al. (2017), BadNets: https://arxiv.org/abs/1708.06733
+- Qi et al. (2021), Hidden Killer: https://arxiv.org/abs/2105.12400
+- Goldwasser et al. (2022), Planting Undetectable Backdoors in Machine Learning Models: https://arxiv.org/abs/2204.06974
+- Carlini et al. (2023), Poisoning Web-Scale Training Datasets is Practical: https://arxiv.org/abs/2302.10149
+- Wan et al. (2023), Poisoning Language Models During Instruction Tuning: https://arxiv.org/abs/2305.00944
+- Mithril Security (2023), PoisonGPT: https://blog.mithrilsecurity.io/poisongpt-how-we-hid-a-lobotomized-llm-on-hugging-face-to-spread-fake-news/
+- Yan et al. (2023), Virtual Prompt Injection: https://arxiv.org/abs/2307.16888
+- Rando and Tramèr (2024), Universal Jailbreak Backdoors from Poisoned Human Feedback: https://arxiv.org/abs/2311.14455
+- Hubinger et al. (2024), Sleeper Agents: https://arxiv.org/abs/2401.05566
+- Yang et al. (2024), Watch Out for Your Agents!: https://arxiv.org/abs/2402.11208
+- Liu et al. (2024), LoRATK: https://arxiv.org/abs/2403.00108
+- Li et al. (2024), BadEdit: https://arxiv.org/abs/2403.13355
+- Egashira et al. (2024), Exploiting LLM Quantization: https://arxiv.org/abs/2405.18137
+- Souly et al. (2025), Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples: https://arxiv.org/abs/2510.07192
+- Fogel et al. (2026), Inference-Time Backdoors via Chat Templates: https://arxiv.org/abs/2602.04653
+- Zhan et al. (2026), Widening the Gap: Exploiting LLM Quantization via Outlier Injection: https://arxiv.org/abs/2605.15152
+- Chen et al. (2018), Activation Clustering: https://arxiv.org/abs/1811.03728
+- Qi et al. (2021), ONION: https://arxiv.org/abs/2011.10369
+- Rando et al. (2024), Competition Report: Finding Universal Jailbreak Backdoors in Aligned LLMs: https://arxiv.org/abs/2404.14461
+- Anthropic (2024), Simple probes can catch sleeper agents: https://www.anthropic.com/research/probes-catch-sleeper-agents
+- Li et al. (2024), Chain-of-Scrutiny: https://arxiv.org/abs/2406.05948
+- Marks et al. (2025), Auditing language models for hidden objectives: https://arxiv.org/abs/2503.10965
+- Shen et al. (2025), BAIT: https://doi.org/10.1109/sp61157.2025.00103
+- Zhong and Raghunathan (2025), Watch the Weights: https://arxiv.org/abs/2508.00161
+- Wang et al. (2025), ConfGuard: https://arxiv.org/abs/2508.01365
+- Bullwinkel et al. (2026), The Trigger in the Haystack: https://arxiv.org/abs/2602.03085
+- Microsoft (2026), Detecting backdoored language models at scale: https://www.microsoft.com/en-us/security/blog/2026/02/04/detecting-backdoored-language-models-at-scale/
+- Puertolas Merenciano et al. (2026), Weight space Detection of Backdoors in LoRA Adapters: https://arxiv.org/abs/2602.15195
+- Honyal et al. (2026), Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors: https://arxiv.org/abs/2612.28778
+- Liu et al. (2018), Fine-Pruning: https://arxiv.org/abs/1805.12185
+- Li et al. (2024), CleanGen: https://arxiv.org/abs/2406.12257
+- Zeng et al. (2024), BEEAR: https://arxiv.org/abs/2406.17092
+- Min et al. (2025), CROW: https://arxiv.org/abs/2411.12768
+- Hugging Face, Pickle Scanning: https://huggingface.co/docs/hub/security-pickle
+- Hugging Face, Safetensors: https://github.com/huggingface/safetensors
+- OWASP LLM06:2025 Excessive Agency: https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
+- Ollama Modelfile: https://docs.ollama.com/modelfile
