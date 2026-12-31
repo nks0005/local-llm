@@ -1,6 +1,6 @@
 # 토큰과 토크나이저
 
-[LLM 원리](README.md) · [토크나이저 자세히](tokenizer/README.md) · 다음: [임베딩과 위치](02-embeddings.md)
+[LLM 원리](README.md) · [토크나이저 자세히](tokenizer/README.md) · 다음: [임베딩과 위치](02-embeddings.md) · [임베딩 자세히](embedding/README.md)
 
 LLM은 글자를 직접 읽지 않습니다. 텍스트는 먼저 **토큰**이라는 조각으로 나뉘고, 각 토큰은 정수 ID로 바뀝니다. 모델이 보는 것은 이 ID의 나열이고, 모델이 내놓는 것도 "다음 ID의 확률"입니다.
 

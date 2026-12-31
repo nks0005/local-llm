@@ -1,0 +1,532 @@
+{
+  "date": "2026-12-31",
+  "model": "qwen3:0.6b",
+  "note": "입력 임베딩은 GGUF의 Q4_K를 역양자화한 값이다. 원본 16비트와 다를 수 있다.",
+  "gguf": {
+    "embedding_length": 1024,
+    "rope_freq_base": 1000000.0,
+    "context_length": 40960,
+    "token_embd": {
+      "dims": [
+        1024,
+        151936
+      ],
+      "type": 12,
+      "offset": 127630336
+    },
+    "output_weight": {
+      "dims": [
+        1024,
+        151936
+      ],
+      "type": 14,
+      "offset": 0
+    },
+    "vocab": 151936,
+    "params": 155582464,
+    "q4k_bytes": 87515136
+  },
+  "ollama_show": {
+    "embedding_length": 1024,
+    "rope.freq_base": 1000000
+  },
+  "vector_king": {
+    "dim": 1024,
+    "l2": 1.0638,
+    "first8": [
+      -0.02267,
+      -0.00479,
+      -0.00479,
+      0.02204,
+      0.0131,
+      -0.03161,
+      0.04886,
+      0.0578
+    ]
+  },
+  "tokens": {
+    "king": [
+      {
+        "piece": "king",
+        "id": 10566
+      }
+    ],
+    "queen": [
+      {
+        "piece": "queen",
+        "id": 93114
+      }
+    ],
+    " king": [
+      {
+        "piece": " king",
+        "id": 11477
+      }
+    ],
+    " queen": [
+      {
+        "piece": " queen",
+        "id": 27906
+      }
+    ],
+    " man": [
+      {
+        "piece": " man",
+        "id": 883
+      }
+    ],
+    " woman": [
+      {
+        "piece": " woman",
+        "id": 5220
+      }
+    ],
+    "apple": [
+      {
+        "piece": "apple",
+        "id": 22377
+      }
+    ],
+    "banana": [
+      {
+        "piece": "banana",
+        "id": 87747
+      }
+    ],
+    " cat": [
+      {
+        "piece": " cat",
+        "id": 8251
+      }
+    ],
+    " dog": [
+      {
+        "piece": " dog",
+        "id": 5562
+      }
+    ],
+    " car": [
+      {
+        "piece": " car",
+        "id": 1803
+      }
+    ],
+    " bus": [
+      {
+        "piece": " bus",
+        "id": 5828
+      }
+    ],
+    " Paris": [
+      {
+        "piece": " Paris",
+        "id": 12095
+      }
+    ],
+    " Seoul": [
+      {
+        "piece": " Seoul",
+        "id": 50189
+      }
+    ],
+    " Korea": [
+      {
+        "piece": " Korea",
+        "id": 11862
+      }
+    ],
+    " France": [
+      {
+        "piece": " France",
+        "id": 9625
+      }
+    ],
+    " 서울": [
+      {
+        "piece": " 서울",
+        "id": 136905
+      }
+    ],
+    " 한국": [
+      {
+        "piece": " 한국",
+        "id": 130092
+      }
+    ],
+    " 일본": [
+      {
+        "piece": " 일본",
+        "id": 136293
+      }
+    ],
+    " 중국": [
+      {
+        "piece": " 중국",
+        "id": 138373
+      }
+    ],
+    " 미국": [
+      {
+        "piece": " 미국",
+        "id": 132662
+      }
+    ],
+    "배": [
+      {
+        "piece": "배",
+        "id": 130609
+      }
+    ],
+    " 배": [
+      {
+        "piece": " 배",
+        "id": 73669
+      }
+    ],
+    "서울": [
+      {
+        "piece": "서",
+        "id": 26698
+      },
+      {
+        "piece": "울",
+        "id": 126893
+      }
+    ],
+    "부산": [
+      {
+        "piece": "부",
+        "id": 63089
+      },
+      {
+        "piece": "산",
+        "id": 85057
+      }
+    ],
+    " 부산": [
+      {
+        "piece": " 부",
+        "id": 85403
+      },
+      {
+        "piece": "산",
+        "id": 85057
+      }
+    ]
+  },
+  "pairs": [
+    {
+      "a": " king",
+      "b": " queen",
+      "id_a": 11477,
+      "id_b": 27906,
+      "cosine": 0.5606
+    },
+    {
+      "a": " man",
+      "b": " woman",
+      "id_a": 883,
+      "id_b": 5220,
+      "cosine": 0.4407
+    },
+    {
+      "a": "king",
+      "b": "queen",
+      "id_a": 10566,
+      "id_b": 93114,
+      "cosine": 0.3347
+    },
+    {
+      "a": "apple",
+      "b": "banana",
+      "id_a": 22377,
+      "id_b": 87747,
+      "cosine": 0.2784
+    },
+    {
+      "a": " cat",
+      "b": " dog",
+      "id_a": 8251,
+      "id_b": 5562,
+      "cosine": 0.3985
+    },
+    {
+      "a": " car",
+      "b": " bus",
+      "id_a": 1803,
+      "id_b": 5828,
+      "cosine": 0.1898
+    },
+    {
+      "a": " cat",
+      "b": " car",
+      "id_a": 8251,
+      "id_b": 1803,
+      "cosine": 0.1828
+    },
+    {
+      "a": " Paris",
+      "b": " Seoul",
+      "id_a": 12095,
+      "id_b": 50189,
+      "cosine": 0.2349
+    },
+    {
+      "a": " Seoul",
+      "b": " Korea",
+      "id_a": 50189,
+      "id_b": 11862,
+      "cosine": 0.5138
+    },
+    {
+      "a": " Paris",
+      "b": " France",
+      "id_a": 12095,
+      "id_b": 9625,
+      "cosine": 0.4622
+    },
+    {
+      "a": " 서울",
+      "b": " 한국",
+      "id_a": 136905,
+      "id_b": 130092,
+      "cosine": 0.3155
+    },
+    {
+      "a": " 한국",
+      "b": " 일본",
+      "id_a": 130092,
+      "id_b": 136293,
+      "cosine": 0.3641
+    },
+    {
+      "a": " 한국",
+      "b": " 미국",
+      "id_a": 130092,
+      "id_b": 132662,
+      "cosine": 0.4062
+    },
+    {
+      "a": " 일본",
+      "b": " 중국",
+      "id_a": 136293,
+      "id_b": 138373,
+      "cosine": 0.4871
+    },
+    {
+      "a": "king",
+      "b": "apple",
+      "id_a": 10566,
+      "id_b": 22377,
+      "cosine": 0.0842
+    },
+    {
+      "a": "배",
+      "b": " 배",
+      "id_a": 130609,
+      "id_b": 73669,
+      "cosine": 0.6402
+    }
+  ],
+  "random_cosine": {
+    "n": 200,
+    "min": -0.0297,
+    "median": 0.1122,
+    "mean": 0.114,
+    "p90": 0.1691,
+    "p99": 0.3937,
+    "max": 0.4748
+  },
+  "generations": [
+    {
+      "prompt": "개가 사람을 물었다.",
+      "tokens": [
+        {
+          "piece": "개",
+          "id": 59761
+        },
+        {
+          "piece": "가",
+          "id": 19969
+        },
+        {
+          "piece": " 사람",
+          "id": 124889
+        },
+        {
+          "piece": "을",
+          "id": 17877
+        },
+        {
+          "piece": " 물",
+          "id": 133553
+        },
+        {
+          "piece": "었다",
+          "id": 125761
+        },
+        {
+          "piece": ".",
+          "id": 13
+        }
+      ],
+      "response": " \"오늘은 10월 1일입니다",
+      "prompt_eval_count": 7
+    },
+    {
+      "prompt": "사람이 개를 물었다.",
+      "tokens": [
+        {
+          "piece": "사",
+          "id": 55054
+        },
+        {
+          "piece": "람",
+          "id": 133016
+        },
+        {
+          "piece": "이",
+          "id": 12802
+        },
+        {
+          "piece": " 개",
+          "id": 73523
+        },
+        {
+          "piece": "를",
+          "id": 18411
+        },
+        {
+          "piece": " 물",
+          "id": 133553
+        },
+        {
+          "piece": "었다",
+          "id": 125761
+        },
+        {
+          "piece": ".",
+          "id": 13
+        }
+      ],
+      "response": " 그 개는 흑색색이고, 그 개",
+      "prompt_eval_count": 8
+    },
+    {
+      "prompt": "The river bank was",
+      "tokens": [
+        {
+          "piece": "The",
+          "id": 785
+        },
+        {
+          "piece": " river",
+          "id": 14796
+        },
+        {
+          "piece": " bank",
+          "id": 6073
+        },
+        {
+          "piece": " was",
+          "id": 572
+        }
+      ],
+      "response": " a place of great importance to the people of the region.",
+      "prompt_eval_count": 4
+    },
+    {
+      "prompt": "The bank loan was",
+      "tokens": [
+        {
+          "piece": "The",
+          "id": 785
+        },
+        {
+          "piece": " bank",
+          "id": 6073
+        },
+        {
+          "piece": " loan",
+          "id": 11679
+        },
+        {
+          "piece": " was",
+          "id": 572
+        }
+      ],
+      "response": " issued by the bank, and the bank loan was issued by",
+      "prompt_eval_count": 4
+    },
+    {
+      "prompt": "나는 배를 타고",
+      "tokens": [
+        {
+          "piece": "나",
+          "id": 60315
+        },
+        {
+          "piece": "는",
+          "id": 16560
+        },
+        {
+          "piece": " 배",
+          "id": 73669
+        },
+        {
+          "piece": "를",
+          "id": 18411
+        },
+        {
+          "piece": "Ġíĥ",
+          "id": 74361
+        },
+        {
+          "piece": "Ģ",
+          "id": 222
+        },
+        {
+          "piece": "고",
+          "id": 34395
+        }
+      ],
+      "response": " 나서야 해요. 이는 배가 너무 오",
+      "prompt_eval_count": 7
+    },
+    {
+      "prompt": "나는 배를 먹고",
+      "tokens": [
+        {
+          "piece": "나",
+          "id": 60315
+        },
+        {
+          "piece": "는",
+          "id": 16560
+        },
+        {
+          "piece": " 배",
+          "id": 73669
+        },
+        {
+          "piece": "를",
+          "id": 18411
+        },
+        {
+          "piece": "Ġë¨",
+          "id": 137767
+        },
+        {
+          "piece": "¹",
+          "id": 117
+        },
+        {
+          "piece": "고",
+          "id": 34395
+        }
+      ],
+      "response": " 싶어요. 하지만 배가 너무 커서 배",
+      "prompt_eval_count": 7
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 # 임베딩과 위치
 
-[LLM 원리](README.md) · 이전: [토큰](01-tokens.md) · 다음: [Attention](03-attention.md)
+[LLM 원리](README.md) · [임베딩 자세히](embedding/README.md) · 이전: [토큰](01-tokens.md) · 다음: [Attention](03-attention.md)
 
-토큰 ID는 그냥 번호라서 크기나 거리에 뜻이 없습니다. 모델은 ID를 **벡터(숫자 목록)**로 바꾼 뒤에 계산합니다. 이 변환이 임베딩이고, 문장 안의 순서는 위치 정보로 따로 넣습니다.
+토큰 ID는 그냥 번호라서 크기나 거리에 뜻이 없습니다. 모델은 ID를 **벡터(숫자 목록)**로 바꾼 뒤에 계산합니다. 이 변환이 임베딩이고, 문장 안의 순서는 위치 정보로 따로 넣습니다. 표에서 벡터를 꺼내는 방법, 비슷한 토큰의 실측 코사인, 문맥과 위치는 [임베딩](embedding/README.md) 폴더에 나눠 적었습니다.
 
 ## 입력 임베딩
 
@@ -67,4 +67,4 @@ curl http://localhost:11434/api/show -d '{ "model": "qwen3:0.6b" }'
 - [Ollama Embeddings](https://docs.ollama.com/capabilities/embeddings)
 - [Ollama API: Show model details](https://docs.ollama.com/api-reference/show-model-details)
 
-확인일: 2026-12-27
+확인일: 2026-12-27. 폴더 안 실측은 2026-12-31.

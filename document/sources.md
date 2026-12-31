@@ -85,6 +85,20 @@
 - Minixhofer et al., Zero-Shot Tokenizer Transfer: https://arxiv.org/abs/2405.07883
 - Pagnoni et al., Byte Latent Transformer: https://arxiv.org/abs/2412.09871
 
+## 임베딩
+
+확인일: 2026-12-31.
+
+- Mikolov et al., word representations: https://arxiv.org/abs/1301.3781
+- Vaswani et al., Attention Is All You Need: https://arxiv.org/abs/1706.03762
+- Su et al., RoFormer: https://arxiv.org/abs/2104.09864
+- Qwen3-0.6B config.json: https://huggingface.co/Qwen/Qwen3-0.6B/blob/main/config.json
+- Ollama Embeddings: https://docs.ollama.com/capabilities/embeddings
+- Ollama embeddinggemma: https://ollama.com/library/embeddinggemma
+- Ollama API: Show model details: https://docs.ollama.com/api-reference/show-model-details
+- GGUF: https://github.com/ggml-org/ggml/blob/master/docs/gguf.md
+- ggml type enum: https://github.com/ggml-org/ggml/blob/master/include/ggml.h
+
 ## 모델
 
 - Qwen Hugging Face: https://huggingface.co/Qwen

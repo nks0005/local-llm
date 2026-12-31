@@ -1,0 +1,652 @@
+{
+  "date": "2026-12-31",
+  "model": "qwen3:0.6b",
+  "note": "템플릿 없이 raw, temperature 0, seed 0, num_predict 12. 같은 설정을 두 번 실행했다.",
+  "two_runs_identical": true,
+  "runs": [
+    [
+      {
+        "prompt": "나는 배를 먹고",
+        "tokens": [
+          {
+            "piece": "나",
+            "id": 60315
+          },
+          {
+            "piece": "는",
+            "id": 16560
+          },
+          {
+            "piece": " 배",
+            "id": 73669
+          },
+          {
+            "piece": "를",
+            "id": 18411
+          },
+          {
+            "piece": "Ġë¨",
+            "id": 137767
+          },
+          {
+            "piece": "¹",
+            "id": 117
+          },
+          {
+            "piece": "고",
+            "id": 34395
+          }
+        ],
+        "response": " 싶어요. 하지만 배가 너무 커서 배",
+        "prompt_eval_count": 7
+      },
+      {
+        "prompt": "나는 배를 타고",
+        "tokens": [
+          {
+            "piece": "나",
+            "id": 60315
+          },
+          {
+            "piece": "는",
+            "id": 16560
+          },
+          {
+            "piece": " 배",
+            "id": 73669
+          },
+          {
+            "piece": "를",
+            "id": 18411
+          },
+          {
+            "piece": "Ġíĥ",
+            "id": 74361
+          },
+          {
+            "piece": "Ģ",
+            "id": 222
+          },
+          {
+            "piece": "고",
+            "id": 34395
+          }
+        ],
+        "response": " 나서야 해요. 이는 배가 너무 오",
+        "prompt_eval_count": 7
+      },
+      {
+        "prompt": "I ate a pear",
+        "tokens": [
+          {
+            "piece": "I",
+            "id": 40
+          },
+          {
+            "piece": " ate",
+            "id": 29812
+          },
+          {
+            "piece": " a",
+            "id": 264
+          },
+          {
+            "piece": " pear",
+            "id": 37690
+          }
+        ],
+        "response": ", and I have 100 grams of fruit.",
+        "prompt_eval_count": 4
+      },
+      {
+        "prompt": "I rode a boat",
+        "tokens": [
+          {
+            "piece": "I",
+            "id": 40
+          },
+          {
+            "piece": " rode",
+            "id": 40661
+          },
+          {
+            "piece": " a",
+            "id": 264
+          },
+          {
+            "piece": " boat",
+            "id": 15328
+          }
+        ],
+        "response": " on the lake, and I saw a boat that was going",
+        "prompt_eval_count": 4
+      },
+      {
+        "prompt": "The river bank was",
+        "tokens": [
+          {
+            "piece": "The",
+            "id": 785
+          },
+          {
+            "piece": " river",
+            "id": 14796
+          },
+          {
+            "piece": " bank",
+            "id": 6073
+          },
+          {
+            "piece": " was",
+            "id": 572
+          }
+        ],
+        "response": " a place of great importance to the people of the region.",
+        "prompt_eval_count": 4
+      },
+      {
+        "prompt": "The bank loan was",
+        "tokens": [
+          {
+            "piece": "The",
+            "id": 785
+          },
+          {
+            "piece": " bank",
+            "id": 6073
+          },
+          {
+            "piece": " loan",
+            "id": 11679
+          },
+          {
+            "piece": " was",
+            "id": 572
+          }
+        ],
+        "response": " issued by the bank, and the bank loan was issued by",
+        "prompt_eval_count": 4
+      },
+      {
+        "prompt": "I poured water from the pitcher",
+        "tokens": [
+          {
+            "piece": "I",
+            "id": 40
+          },
+          {
+            "piece": " poured",
+            "id": 42933
+          },
+          {
+            "piece": " water",
+            "id": 3015
+          },
+          {
+            "piece": " from",
+            "id": 504
+          },
+          {
+            "piece": " the",
+            "id": 279
+          },
+          {
+            "piece": " pitcher",
+            "id": 40970
+          }
+        ],
+        "response": " into a glass, and the glass is full of water.",
+        "prompt_eval_count": 6
+      },
+      {
+        "prompt": "The pitcher threw the ball",
+        "tokens": [
+          {
+            "piece": "The",
+            "id": 785
+          },
+          {
+            "piece": " pitcher",
+            "id": 40970
+          },
+          {
+            "piece": " threw",
+            "id": 22192
+          },
+          {
+            "piece": " the",
+            "id": 279
+          },
+          {
+            "piece": " ball",
+            "id": 4935
+          }
+        ],
+        "response": ", and the ball was in the air for a few seconds",
+        "prompt_eval_count": 5
+      },
+      {
+        "prompt": "The crane stood by the river",
+        "tokens": [
+          {
+            "piece": "The",
+            "id": 785
+          },
+          {
+            "piece": " crane",
+            "id": 72947
+          },
+          {
+            "piece": " stood",
+            "id": 14638
+          },
+          {
+            "piece": " by",
+            "id": 553
+          },
+          {
+            "piece": " the",
+            "id": 279
+          },
+          {
+            "piece": " river",
+            "id": 14796
+          }
+        ],
+        "response": "bank, its frame was a bit of a mess. The",
+        "prompt_eval_count": 6
+      },
+      {
+        "prompt": "The crane lifted the beam",
+        "tokens": [
+          {
+            "piece": "The",
+            "id": 785
+          },
+          {
+            "piece": " crane",
+            "id": 72947
+          },
+          {
+            "piece": " lifted",
+            "id": 29731
+          },
+          {
+            "piece": " the",
+            "id": 279
+          },
+          {
+            "piece": " beam",
+            "id": 23418
+          }
+        ],
+        "response": ", and the beam was lifted by the crane's lifting mechanism",
+        "prompt_eval_count": 5
+      },
+      {
+        "prompt": "The bat flew",
+        "tokens": [
+          {
+            "piece": "The",
+            "id": 785
+          },
+          {
+            "piece": " bat",
+            "id": 15743
+          },
+          {
+            "piece": " flew",
+            "id": 31022
+          }
+        ],
+        "response": " from the first to the second, then to the third,",
+        "prompt_eval_count": 3
+      },
+      {
+        "prompt": "He swung the bat",
+        "tokens": [
+          {
+            "piece": "He",
+            "id": 1519
+          },
+          {
+            "piece": " swung",
+            "id": 69855
+          },
+          {
+            "piece": " the",
+            "id": 279
+          },
+          {
+            "piece": " bat",
+            "id": 15743
+          }
+        ],
+        "response": " and the bat was swinging in the air. He was a",
+        "prompt_eval_count": 4
+      }
+    ],
+    [
+      {
+        "prompt": "나는 배를 먹고",
+        "tokens": [
+          {
+            "piece": "나",
+            "id": 60315
+          },
+          {
+            "piece": "는",
+            "id": 16560
+          },
+          {
+            "piece": " 배",
+            "id": 73669
+          },
+          {
+            "piece": "를",
+            "id": 18411
+          },
+          {
+            "piece": "Ġë¨",
+            "id": 137767
+          },
+          {
+            "piece": "¹",
+            "id": 117
+          },
+          {
+            "piece": "고",
+            "id": 34395
+          }
+        ],
+        "response": " 싶어요. 하지만 배가 너무 커서 배",
+        "prompt_eval_count": 7
+      },
+      {
+        "prompt": "나는 배를 타고",
+        "tokens": [
+          {
+            "piece": "나",
+            "id": 60315
+          },
+          {
+            "piece": "는",
+            "id": 16560
+          },
+          {
+            "piece": " 배",
+            "id": 73669
+          },
+          {
+            "piece": "를",
+            "id": 18411
+          },
+          {
+            "piece": "Ġíĥ",
+            "id": 74361
+          },
+          {
+            "piece": "Ģ",
+            "id": 222
+          },
+          {
+            "piece": "고",
+            "id": 34395
+          }
+        ],
+        "response": " 나서야 해요. 이는 배가 너무 오",
+        "prompt_eval_count": 7
+      },
+      {
+        "prompt": "I ate a pear",
+        "tokens": [
+          {
+            "piece": "I",
+            "id": 40
+          },
+          {
+            "piece": " ate",
+            "id": 29812
+          },
+          {
+            "piece": " a",
+            "id": 264
+          },
+          {
+            "piece": " pear",
+            "id": 37690
+          }
+        ],
+        "response": ", and I have 100 grams of fruit.",
+        "prompt_eval_count": 4
+      },
+      {
+        "prompt": "I rode a boat",
+        "tokens": [
+          {
+            "piece": "I",
+            "id": 40
+          },
+          {
+            "piece": " rode",
+            "id": 40661
+          },
+          {
+            "piece": " a",
+            "id": 264
+          },
+          {
+            "piece": " boat",
+            "id": 15328
+          }
+        ],
+        "response": " on the lake, and I saw a boat that was going",
+        "prompt_eval_count": 4
+      },
+      {
+        "prompt": "The river bank was",
+        "tokens": [
+          {
+            "piece": "The",
+            "id": 785
+          },
+          {
+            "piece": " river",
+            "id": 14796
+          },
+          {
+            "piece": " bank",
+            "id": 6073
+          },
+          {
+            "piece": " was",
+            "id": 572
+          }
+        ],
+        "response": " a place of great importance to the people of the region.",
+        "prompt_eval_count": 4
+      },
+      {
+        "prompt": "The bank loan was",
+        "tokens": [
+          {
+            "piece": "The",
+            "id": 785
+          },
+          {
+            "piece": " bank",
+            "id": 6073
+          },
+          {
+            "piece": " loan",
+            "id": 11679
+          },
+          {
+            "piece": " was",
+            "id": 572
+          }
+        ],
+        "response": " issued by the bank, and the bank loan was issued by",
+        "prompt_eval_count": 4
+      },
+      {
+        "prompt": "I poured water from the pitcher",
+        "tokens": [
+          {
+            "piece": "I",
+            "id": 40
+          },
+          {
+            "piece": " poured",
+            "id": 42933
+          },
+          {
+            "piece": " water",
+            "id": 3015
+          },
+          {
+            "piece": " from",
+            "id": 504
+          },
+          {
+            "piece": " the",
+            "id": 279
+          },
+          {
+            "piece": " pitcher",
+            "id": 40970
+          }
+        ],
+        "response": " into a glass, and the glass is full of water.",
+        "prompt_eval_count": 6
+      },
+      {
+        "prompt": "The pitcher threw the ball",
+        "tokens": [
+          {
+            "piece": "The",
+            "id": 785
+          },
+          {
+            "piece": " pitcher",
+            "id": 40970
+          },
+          {
+            "piece": " threw",
+            "id": 22192
+          },
+          {
+            "piece": " the",
+            "id": 279
+          },
+          {
+            "piece": " ball",
+            "id": 4935
+          }
+        ],
+        "response": ", and the ball was in the air for a few seconds",
+        "prompt_eval_count": 5
+      },
+      {
+        "prompt": "The crane stood by the river",
+        "tokens": [
+          {
+            "piece": "The",
+            "id": 785
+          },
+          {
+            "piece": " crane",
+            "id": 72947
+          },
+          {
+            "piece": " stood",
+            "id": 14638
+          },
+          {
+            "piece": " by",
+            "id": 553
+          },
+          {
+            "piece": " the",
+            "id": 279
+          },
+          {
+            "piece": " river",
+            "id": 14796
+          }
+        ],
+        "response": "bank, its frame was a bit of a mess. The",
+        "prompt_eval_count": 6
+      },
+      {
+        "prompt": "The crane lifted the beam",
+        "tokens": [
+          {
+            "piece": "The",
+            "id": 785
+          },
+          {
+            "piece": " crane",
+            "id": 72947
+          },
+          {
+            "piece": " lifted",
+            "id": 29731
+          },
+          {
+            "piece": " the",
+            "id": 279
+          },
+          {
+            "piece": " beam",
+            "id": 23418
+          }
+        ],
+        "response": ", and the beam was lifted by the crane's lifting mechanism",
+        "prompt_eval_count": 5
+      },
+      {
+        "prompt": "The bat flew",
+        "tokens": [
+          {
+            "piece": "The",
+            "id": 785
+          },
+          {
+            "piece": " bat",
+            "id": 15743
+          },
+          {
+            "piece": " flew",
+            "id": 31022
+          }
+        ],
+        "response": " from the first to the second, then to the third,",
+        "prompt_eval_count": 3
+      },
+      {
+        "prompt": "He swung the bat",
+        "tokens": [
+          {
+            "piece": "He",
+            "id": 1519
+          },
+          {
+            "piece": " swung",
+            "id": 69855
+          },
+          {
+            "piece": " the",
+            "id": 279
+          },
+          {
+            "piece": " bat",
+            "id": 15743
+          }
+        ],
+        "response": " and the bat was swinging in the air. He was a",
+        "prompt_eval_count": 4
+      }
+    ]
+  ]
+}
