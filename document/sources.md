@@ -87,12 +87,19 @@
 
 ## 임베딩
 
-확인일: 2026-12-31.
+확인일: 2026-12-31. 위치 인코딩과 RoPE 절의 추가 출처는 2027-01-01.
 
 - Mikolov et al., word representations: https://arxiv.org/abs/1301.3781
 - Vaswani et al., Attention Is All You Need: https://arxiv.org/abs/1706.03762
+- Gehring et al., Convolutional Sequence to Sequence Learning: https://arxiv.org/abs/1705.03122
 - Su et al., RoFormer: https://arxiv.org/abs/2104.09864
+- Peng et al., YaRN: https://arxiv.org/abs/2309.00071
+- Qwen3 Technical Report: https://arxiv.org/abs/2505.09388
 - Qwen3-0.6B config.json: https://huggingface.co/Qwen/Qwen3-0.6B/blob/main/config.json
+- Qwen3-0.6B model card: https://huggingface.co/Qwen/Qwen3-0.6B
+- Qwen3-8B model card: https://huggingface.co/Qwen/Qwen3-8B
+- Transformers Qwen3 modeling: https://github.com/huggingface/transformers/blob/main/src/transformers/models/qwen3/modeling_qwen3.py
+- llama.cpp Qwen3: https://github.com/ggml-org/llama.cpp/blob/master/src/models/qwen3.cpp
 - Ollama Embeddings: https://docs.ollama.com/capabilities/embeddings
 - Ollama embeddinggemma: https://ollama.com/library/embeddinggemma
 - Ollama API: Show model details: https://docs.ollama.com/api-reference/show-model-details

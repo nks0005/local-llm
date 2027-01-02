@@ -14,7 +14,7 @@
 | 1 | [토큰과 토크나이저](01-tokens.md) | 컨텍스트와 속도가 왜 글자가 아니라 토큰 기준인가 |
 | 1-1 | [토크나이저](tokenizer/README.md) | 목록에 없는 글자, 어휘 크기, 관련 논문 |
 | 2 | [임베딩과 위치](02-embeddings.md) | ID가 어떻게 벡터가 되고, RAG의 임베딩과 무엇이 다른가 |
-| 2-1 | [임베딩](embedding/README.md) | 표 조회, 비슷한 토큰, 문맥, 위치, 실측 |
+| 2-1 | [임베딩](embedding/README.md) | 표 조회, 비슷한 토큰, 문맥, 위치, 초기 위치 인코딩, RoPE, 실측 |
 | 3 | [Attention](03-attention.md) | KV cache가 왜 생기고, GQA가 메모리를 얼마나 줄이는가 |
 | 4 | [Transformer 블록](04-transformer-block.md) | "8B"의 파라미터가 어디에 몇 개 있는가 |
 | 5 | [생성](05-generation.md) | 생성 파라미터와 속도 지표가 무엇을 가리키는가 |

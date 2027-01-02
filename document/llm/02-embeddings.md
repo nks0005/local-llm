@@ -28,11 +28,12 @@ RAG에서 말하는 "임베딩"은 오른쪽입니다. Ollama 문서는 `/api/em
 
 다음 문서의 attention은 토큰들 사이의 관계를 계산하지만, 그 계산 자체에는 순서 개념이 없습니다. "개가 사람을 물었다"와 "사람이 개를 물었다"를 구분하려면 위치를 따로 알려 줘야 합니다.
 
-초기 Transformer는 위치마다 정해진 벡터를 더했습니다. 요즘 많은 LLM은 **RoPE(Rotary Position Embedding)**를 씁니다.
+초기 Transformer는 위치마다 정해진 벡터를 더했습니다. 그 계산은 [초기 Transformer는 목록을 더한다](embedding/06-add.md)에 있습니다. 요즘 많은 LLM은 **RoPE(Rotary Position Embedding)**를 씁니다.
 
 - attention에서 쓰는 query와 key 벡터를 위치에 비례한 각도로 회전시킵니다.
 - 두 벡터를 내적하면 회전 각도의 차이, 즉 **두 토큰 사이의 거리**가 결과에 반영됩니다.
 - 회전의 기준 주기를 정하는 값이 `rope_theta`입니다. Qwen3-8B 설정은 1,000,000입니다.
+- 회전을 숫자 두 개의 평면으로 보는 설명은 [RoPE는 목록을 돌린다](embedding/07-rope.md)에 있습니다.
 
 모델 카드에서 "YaRN으로 컨텍스트 확장" 같은 문구는 이 회전 방식을 학습 때보다 긴 거리에 맞게 조정한다는 뜻입니다. 설정 파일의 `max_position_embeddings`(Qwen3-8B는 40,960)와 카드가 말하는 지원 길이, 런타임이 실제로 잡는 길이는 서로 다를 수 있으므로 따로 확인합니다.
 
