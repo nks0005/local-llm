@@ -106,6 +106,21 @@
 - GGUF: https://github.com/ggml-org/ggml/blob/master/docs/gguf.md
 - ggml type enum: https://github.com/ggml-org/ggml/blob/master/include/ggml.h
 
+## Attention
+
+확인일: 2027-01-02.
+
+- Vaswani et al., Attention Is All You Need: https://arxiv.org/abs/1706.03762
+- Ainslie et al., GQA: https://arxiv.org/abs/2305.13245
+- Su et al., RoFormer: https://arxiv.org/abs/2104.09864
+- Qwen3 Technical Report: https://arxiv.org/abs/2505.09388
+- Qwen3-0.6B config.json: https://huggingface.co/Qwen/Qwen3-0.6B/blob/main/config.json
+- Transformers Qwen3 modeling: https://github.com/huggingface/transformers/blob/main/src/transformers/models/qwen3/modeling_qwen3.py
+- llama.cpp Qwen3: https://github.com/ggml-org/llama.cpp/blob/master/src/models/qwen3.cpp
+- Ollama API: Show model details: https://docs.ollama.com/api-reference/show-model-details
+- GGUF: https://github.com/ggml-org/ggml/blob/master/docs/gguf.md
+- ggml type enum: https://github.com/ggml-org/ggml/blob/master/include/ggml.h
+
 ## 모델
 
 - Qwen Hugging Face: https://huggingface.co/Qwen

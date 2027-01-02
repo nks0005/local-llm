@@ -30,7 +30,7 @@
 
 초기 Transformer는 위치마다 정해 둔 숫자 목록을 임베딩에 더했습니다. 그 목록을 사인과 코사인으로 만드는 방법은 [초기 Transformer는 목록을 더한다](06-add.md)에 적었습니다. 요즘 많은 LLM은 **RoPE(Rotary Position Embedding)**를 씁니다. Su 등의 논문은 각 위치의 목록을 회전시키고, attention이 두 토큰을 비교할 때는 **서로 얼마나 떨어져 있는지**가 들어가게 만든다고 설명합니다. 회전이 숫자 목록에 무엇을 하는지는 [RoPE는 목록을 돌린다](07-rope.md)에 적었습니다.
 
-- attention에서 쓰는 query와 key를 위치에 비례한 각도로 돌립니다.
+- attention에서 쓰는 query와 key를 위치에 비례한 각도로 돌립니다. query와 key가 무엇인지는 다음 폴더인 [Attention](../attention/02-qkv.md)에서 봅니다.
 - 두 목록을 비교하면, 회전 각도의 차이 즉 두 토큰 사이의 거리가 결과에 반영됩니다.
 - 회전의 기준 주기를 정하는 값이 `rope_theta`입니다.
 

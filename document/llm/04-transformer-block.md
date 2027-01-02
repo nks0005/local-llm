@@ -1,6 +1,6 @@
 # Transformer 블록
 
-[LLM 원리](README.md) · 이전: [Attention](03-attention.md) · 다음: [생성](05-generation.md)
+[LLM 원리](README.md) · 이전: [Attention](03-attention.md) · [Attention 자세히](attention/README.md) · 다음: [생성](05-generation.md)
 
 LLM은 같은 모양의 **블록**을 여러 층 쌓은 구조입니다. 블록 하나는 attention과 FFN 두 부분으로 되어 있고, 토큰마다 길이가 같은 벡터 하나가 블록을 차례로 통과하며 조금씩 고쳐집니다. Ollama의 `block_count`, Hugging Face 설정의 `num_hidden_layers`가 이 층 수입니다.
 

@@ -1,6 +1,6 @@
 # 정보가 있는 곳
 
-[임베딩](README.md) · 이전: [RoPE는 목록을 돌린다](07-rope.md)
+[임베딩](README.md) · 이전: [RoPE는 목록을 돌린다](07-rope.md) · 다음: [Attention](../attention/README.md)
 
 입력 임베딩 표는 모델 가중치의 일부입니다. 토크나이저처럼 따로 떨어진 사전 파일이 아닙니다. 원본과 Ollama가 두는 위치가 다릅니다.
 
@@ -59,6 +59,8 @@ python3 lab/embed.py
 ```
 
 `/api/show`는 목록 길이와 RoPE 값을 보여 줍니다. 표의 실제 숫자는 모델 파일을 읽어야 합니다. `lab/embed.py`는 Ollama가 `127.0.0.1:11434`에서 실행 중이어야 합니다.
+
+여기까지가 토큰 번호에서 출발 목록을 꺼내고, 위치를 어디에 넣는지를 본 단계입니다. 그 목록을 앞 토큰과 섞는 다음 단계는 [Attention](../attention/README.md)입니다.
 
 ## 확인 질문
 

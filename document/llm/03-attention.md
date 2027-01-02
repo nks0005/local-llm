@@ -1,8 +1,8 @@
 # Attention
 
-[LLM 원리](README.md) · 이전: [임베딩과 위치](02-embeddings.md) · 다음: [Transformer 블록](04-transformer-block.md)
+[LLM 원리](README.md) · [Attention 자세히](attention/README.md) · 이전: [임베딩과 위치](02-embeddings.md) · 다음: [Transformer 블록](04-transformer-block.md)
 
-Attention은 각 토큰이 **앞에 나온 토큰 중 무엇을 얼마나 참고할지** 정해서, 그 토큰들의 정보를 가중 평균으로 가져오는 계산입니다. "그것은"이 앞의 어느 명사를 가리키는지 같은 관계가 여기서 처리됩니다. KV cache가 왜 생기는지도 이 계산에서 나옵니다.
+Attention은 각 토큰이 **앞에 나온 토큰 중 무엇을 얼마나 참고할지** 정해서, 그 토큰들의 정보를 가중 평균으로 가져오는 계산입니다. "그것은"이 앞의 어느 명사를 가리키는지 같은 관계가 여기서 처리됩니다. KV cache가 왜 생기는지도 이 계산에서 나옵니다. Query·Key·Value부터 점수, 섞기, 헤드, cache까지는 [Attention](attention/README.md) 폴더에 나눠 적었습니다.
 
 ## Query, Key, Value
 

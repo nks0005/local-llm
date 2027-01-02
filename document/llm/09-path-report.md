@@ -140,10 +140,10 @@ attention 안에서는 토큰마다 목록을 Query, Key, Value로 바꿉니다.
 | 토크나이저 | 글을 번호로 바꾸는 단계까지 정리됨 | [토큰](01-tokens.md), [토크나이저](tokenizer/README.md) |
 | 임베딩 | 표 조회, 같은 토큰, 문맥이 아직 없음 | [임베딩](embedding/README.md) |
 | 위치 | 초기 더하기와 RoPE의 차이까지 정리됨 | [위치가 필요한 이유](embedding/05-position.md), [RoPE](embedding/07-rope.md) |
-| attention | 임베딩 다음의 계산. 아직 본 문서로 들어가지 않음 | [Attention](03-attention.md) |
+| attention | 임베딩 다음의 계산 | [Attention](attention/README.md) |
 | 블록과 생성 | attention 다음 | [Transformer 블록](04-transformer-block.md), [생성](05-generation.md) |
 
-읽는 순서로 보면, 임베딩 폴더 다음은 [Attention](03-attention.md)이 맞습니다. 계산 순서로 보면, 토크나이저 바로 다음은 attention이 아니라 임베딩입니다.
+읽는 순서로 보면, 임베딩 폴더 다음은 [Attention](attention/README.md)이 맞습니다. 계산 순서로 보면, 토크나이저 바로 다음은 attention이 아니라 임베딩입니다.
 
 ## 확인 질문
 

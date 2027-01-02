@@ -2,7 +2,7 @@
 
 [임베딩](README.md) · 이전: [초기 Transformer는 목록을 더한다](06-add.md) · 다음: [정보가 있는 곳](08-where.md)
 
-RoPE(Rotary Position Embedding)는 토큰의 위치를, 숫자 목록을 **돌리는 각도**로 넣습니다. 임베딩 표의 줄을 바꾸는 단계가 아닙니다. attention이 query와 key를 비교할 때, 두 토큰이 서로 얼마나 떨어져 있는지가 들어가게 만듭니다.
+RoPE(Rotary Position Embedding)는 토큰의 위치를, 숫자 목록을 **돌리는 각도**로 넣습니다. 임베딩 표의 줄을 바꾸는 단계가 아닙니다. attention이 query와 key를 비교할 때, 두 토큰이 서로 얼마나 떨어져 있는지가 들어가게 만듭니다. query와 key를 만드는 방법은 다음 폴더인 [Attention](../attention/02-qkv.md)에서 봅니다. 이 문서는 그 목록을 위치에 맞게 돌리는 일만 봅니다.
 
 [위치가 필요한 이유](05-position.md)는 순서를 왜 따로 넣는지까지 적었습니다. 초기 Transformer가 위치 목록을 더하던 방법은 [초기 Transformer는 목록을 더한다](06-add.md)에 있습니다. 이 문서는 그다음 방식인 회전이 무엇을 하는지를 봅니다.
 

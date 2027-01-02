@@ -37,6 +37,7 @@
 - [LLM 원리](llm/README.md): 토큰, 임베딩, attention, Transformer 블록, 생성
 - [토크나이저](llm/tokenizer/README.md): 목록, 없는 글자, 어휘 크기, 논문
 - [임베딩](llm/embedding/README.md): 표 조회, 비슷한 토큰, 문맥, 위치, 초기 위치 인코딩, RoPE, 실측
+- [Attention](llm/attention/README.md): Query·Key·Value, 점수, 섞기, causal mask, 헤드, KV cache, 길이 비용
 - [LLM 백도어](llm/08-backdoor-report.md): 공격 분류, 탐지와 방어 연구
 - [토크나이저 다음 경로](llm/09-path-report.md): 토크나이저 다음은 임베딩이고, attention은 그다음이라는 정리
 

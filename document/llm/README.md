@@ -16,6 +16,7 @@
 | 2 | [임베딩과 위치](02-embeddings.md) | ID가 어떻게 벡터가 되고, RAG의 임베딩과 무엇이 다른가 |
 | 2-1 | [임베딩](embedding/README.md) | 표 조회, 비슷한 토큰, 문맥, 위치, 초기 위치 인코딩, RoPE, 실측 |
 | 3 | [Attention](03-attention.md) | KV cache가 왜 생기고, GQA가 메모리를 얼마나 줄이는가 |
+| 3-1 | [Attention 자세히](attention/README.md) | 임베딩 다음에 Query·Key·Value로 앞 토큰을 어떻게 섞는가 |
 | 4 | [Transformer 블록](04-transformer-block.md) | "8B"의 파라미터가 어디에 몇 개 있는가 |
 | 5 | [생성](05-generation.md) | 생성 파라미터와 속도 지표가 무엇을 가리키는가 |
 | 6 | [토크나이저 비교](06-tokenizer-comparison.md) | 어휘 구성이 한국어의 토큰 수, 정답률, 속도에 어떻게 나타나는가 (실측) |
